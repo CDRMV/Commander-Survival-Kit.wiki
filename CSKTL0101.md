@@ -3,7 +3,7 @@
     <thead>
         <tr>
             <th colspan="2">
-                <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/images/mods/commander-survival-kit-research.png" width="160px" />
+                <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0101_icon.png" width="160px" />
                 Commander Survival Kit Research
             </th>
         </tr>
