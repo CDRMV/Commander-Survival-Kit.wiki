@@ -70,7 +70,7 @@
     * – <a href="#uef">UEF</a>
     * – <a href="#aeon">Aeon</a>
     * – <a href="#cybran">Cybran</a>
-3. – <a href="#blueprintmerges">Blueprint merges</a>
+3. – <a href="#blueprint-merges">Blueprint merges</a>
 </details>
 </brewwikitoc>
 </brewwikileadtext>
