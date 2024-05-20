@@ -19,12 +19,12 @@
             <td><a href="Commander Survival Kit Units">Commander Survival Kit Units</a></td>
         </tr>
         <tr>
-            <td align="right"><strong>Status:</strong></td>
-            <td>In Development</td>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td>CSKTL0101</td>
         </tr>
         <tr>
-            <td align="right"><strong>Version:</strong></td>
-            <td>1</td>
+            <td align="right"><strong>Faction:</strong></td>
+            <td>UEF</td>
         </tr>
       <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><strong>Research Trees Status:</strong></td></tr>
