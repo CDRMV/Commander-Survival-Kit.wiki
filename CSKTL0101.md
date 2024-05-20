@@ -94,6 +94,12 @@
 
 ### Order capabilities
 
+<table>
+    <tr>
+        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="T1"/></td>
+    </tr>
+</table>
+
 </brewwikimodunits>
 
 <brewwikimergeunits>
