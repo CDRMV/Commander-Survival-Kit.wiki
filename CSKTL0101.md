@@ -74,20 +74,10 @@
 </brewwikimodinfobox>
 <brewwikileadtext>
 
-***Commander Survival Kit Research*** is a mod by CDRMV. Its mod menu description is:
-<blockquote>A Addon for the Commander Survival Kit, which adds a Research System into the Game.</blockquote>
 
 <brewwikitoc>
 
-<details>
-<summary>Contents</summary>
 
-1. – <a href="#units">Units</a>
-    * – <a href="#uef">UEF</a>
-    * – <a href="#aeon">Aeon</a>
-    * – <a href="#cybran">Cybran</a>
-    * – <a href="#seraphim">Seraphim</a>
-</details>
 </brewwikitoc>
 </brewwikileadtext>
 
