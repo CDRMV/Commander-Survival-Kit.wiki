@@ -212,7 +212,7 @@ Version 1 contains the following units:
         <td><a href="CSKCA0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Advanced Gunship" width="64px" /></a></td>
     </tr>
     <tr>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T4.png" title="T4" /></td>
+        <td rowspan="4"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T4.png" title="T4" /></td>
         <td><a href="URBCB0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Magnet Defense" width="64px" /></a></td>
         <td><a href="URBCB0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Point Defense" width="64px" /></a></td>
         <td><a href="CSKCL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Defense Walker" width="64px" /></a></td>
