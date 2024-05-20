@@ -57,14 +57,11 @@
 * <a href="CSKTL0203" title="Howitzer 4000">Tech 2 Mobile Artillery</a>
 * <a href="CSKTL0204" title="K280 Vigilante">Tech 2 Mobile Tactical Missile Defense</a>
 * <a href="UEBTB0203" title="TB-X1: Turboplasma">Tech 2 Multi Defense Turret</a>
-* <a href="UEBTB0202a" title="UEBTB0202a">Tech 2 Shield Fence Beam Dummy</a>
-* <a href="UEBTB0202b" title="UEBTB0202b">Tech 2 Shield Fence Beam Dummy</a>
 * <a href="UEBTB0202" title="UEBTB0202">Tech 2 Shield Fence</a>
 * <a href="CSKTS0110" title="Mikasa Class">Tech 1 Dreadnought</a>
 * <a href="CSKTL0101" title="Mech Marine JP-X1">Tech 1 Light Jetpack Ambush Bot</a>
 * <a href="CSKTL0100" title="MC-100 Beamer">Tech 1 Light Mobile Maser Cannon</a>
 * <a href="UEBTB0102" title="Bunker MK I">Tech 1 Light Vehicle Bunker</a>
-* <a href="UEFSSP01XX" title="Smokescreen">Tech 1 Smokescreen</a>
 </p>
 </details>
 <details>
@@ -83,8 +80,6 @@
 * <a href="CSKAL0305" title="Royal Osiris">Tech 3 Hover Beam Tank</a>
 * <a href="CSKAL0300" title="Mysterian">Tech 3 Siege Tripod</a>
 * <a href="CSKAA0200" title="Oberon">Tech 2 Bomber</a>
-* <a href="UABAB0201a" title="UABAB0201a">Tech 2 Laser Fence Beam Dummy</a>
-* <a href="UABAB0201b" title="UABAB0201b">Tech 2 Laser Fence Beam Dummy</a>
 * <a href="UABAB0201" title="UABAB0201">Tech 2 Laser Fence</a>
 </p>
 </details>
@@ -108,26 +103,14 @@
 * <a href="URBCB0300" title="The Stinger Mark-1">Tech 3 Heavy Point Defense</a>
 * <a href="CSKCL0304" title="C8: Lockdown Mark II">Tech 3 Heavy Sniper Tripod</a>
 * <a href="CSKCL0306" title="CG-167: Sphire">Tech 3 Mobile Missile Battery</a>
-* <a href="URFSSP03XX" title="Nanites">Tech 3 Nanites</a>
-* <a href="URFSSP04XX" title="Nanites">Tech 3 Nanites</a>
-* <a href="URFSSP05XX" title="Nanites">Tech 3 Nanites</a>
-* <a href="URFSSP06XX" title="Nanites">Tech 3 Nanites</a>
-* <a href="URFSSP07XX" title="Nanites">Tech 3 Nanites</a>
-* <a href="URFSSP08XX" title="Nanites">Tech 3 Nanites</a>
-* <a href="URFSSP09XX" title="Nanites">Tech 3 Nanites</a>
-* <a href="URFSSP10XX" title="Nanites">Tech 3 Nanites</a>
 * <a href="CSKCL0305" title="C6: Lockdown Mark I">Tech 3 Sniper Tripod</a>
 * <a href="CSKCA0200" title="Meganula MkI">Tech 2 Advanced Gunship</a>
 * <a href="CSKCL0202" title="Rollmonite V-230">Tech 2 Assault Bot</a>
-* <a href="URBCB0201a" title="URBCB0201a">Tech 2 Laser Fence Beam Dummy</a>
-* <a href="URBCB0201b" title="URBCB0201b">Tech 2 Laser Fence Beam Dummy</a>
 * <a href="URBCB0201" title="URBCB0201">Tech 2 Laser Fence</a>
 * <a href="CSKCS0220" title="Assasinit Class">Tech 2 Mobile Naval Weapon Platform</a>
-* <a href="URFSSP02XX" title="Nanites">Tech 2 Nanites</a>
 * <a href="CSKCL0201" title="Eraser Mark-1">Tech 2 Shredder Drone</a>
 * <a href="CSKCL0203" title="Terminator Mark I">Tech 2 Tank Bot</a>
 * <a href="URBCB0102" title="Comb MK I">Tech 1 Light Vehicle Bunker</a>
-* <a href="URFSSP01XX" title="Nanites">Tech 1 Nanites</a>
 </p>
 </details>
 <details>
