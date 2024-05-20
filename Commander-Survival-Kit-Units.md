@@ -213,13 +213,13 @@ Version 1 contains the following units:
     </tr>
     <tr>
         <td><img src="icons/T4.png" title="T4" /></td>
-        <td><a href="URBCB0400"><img src="icons/units/unidentified_icon.png" title="Experimental Magnet Defense" width="64px" /></a></td>
-        <td><a href="URBCB0401"><img src="icons/units/unidentified_icon.png" title="Experimental Point Defense" width="64px" /></a></td>
-        <td><a href="CSKCL0400"><img src="icons/units/unidentified_icon.png" title="Experimental Defense Walker" width="64px" /></a></td>
-        <td><a href="CSKCL0401"><img src="icons/units/unidentified_icon.png" title="Experimental Siege Walker" width="64px" /></a></td>
-        <td><a href="CSKCL0402"><img src="icons/units/unidentified_icon.png" title="Experimental Cyber Worm" width="64px" /></a></td>
-        <td><a href="CSKCL0403"><img src="icons/units/unidentified_icon.png" title="Experimental Attack Cyborg" width="64px" /></a></td>
-        <td><a href="CSKCL0405"><img src="icons/units/unidentified_icon.png" title="Experimental Support Cyborg" width="64px" /></a></td>
+        <td><a href="URBCB0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Magnet Defense" width="64px" /></a></td>
+        <td><a href="URBCB0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Point Defense" width="64px" /></a></td>
+        <td><a href="CSKCL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Defense Walker" width="64px" /></a></td>
+        <td><a href="CSKCL0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Siege Walker" width="64px" /></a></td>
+        <td><a href="CSKCL0402"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Cyber Worm" width="64px" /></a></td>
+        <td><a href="CSKCL0403"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Attack Cyborg" width="64px" /></a></td>
+        <td><a href="CSKCL0405"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Support Cyborg" width="64px" /></a></td>
     </tr>
 </table>
 
