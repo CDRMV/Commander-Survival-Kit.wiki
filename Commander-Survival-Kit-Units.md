@@ -65,8 +65,8 @@
 <details>
 <summary>Contents</summary>
 
-1. – <a href="#abilities">Abilities</a>
-2. – <a href="#Order capabilities">Order capabilities</a>
+1. – <a href="#history">History</a>
+2. – <a href="#units">Units</a>
 
 </details>
 </brewwikitoc>
