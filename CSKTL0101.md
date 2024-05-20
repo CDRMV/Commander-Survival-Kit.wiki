@@ -26,46 +26,6 @@
             <td align="right"><strong>Faction:</strong></td>
             <td>UEF</td>
         </tr>
-      <tr><td align="center" colspan="2"></td></tr>
-        <tr><td align="center" colspan="2"><strong>Research Trees Status:</strong></td></tr>
-        <tr>
-            <td align="right"><strong>UEF:</strong></td>
-            <td>In Development</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Aeon:</strong></td>
-            <td>In Development</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Cybran:</strong></td>
-            <td>In Development</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Seraphim:</strong></td>
-            <td>In Development</td>
-        </tr>
-        <tr><td align="center" colspan="3"></td></tr>
-        <tr><td align="center" colspan="3"><strong>Unit counts:</strong></td></tr>
-        <tr>
-            <td align="right"><strong>UEF:</strong></td>
-            <td>1</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Aeon:</strong></td>
-            <td>1</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Cybran:</strong></td>
-            <td>1</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Seraphim:</strong></td>
-            <td>1</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Total:</strong></td>
-            <td>4</td>
-        </tr>
     </tbody>
 </table>
 
