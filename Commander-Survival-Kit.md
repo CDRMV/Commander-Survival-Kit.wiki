@@ -18,8 +18,13 @@
             <td>CDRMV</td>
         </tr>
         <tr>
-            <td align="right"><strong>Version:</strong></td>
+            <td align="right"><strong>Released Version:</strong></td>
+            <td>17</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Development Version:</strong></td>
             <td>18</td>
+        </tr>
     </tbody>
 </table>
 
