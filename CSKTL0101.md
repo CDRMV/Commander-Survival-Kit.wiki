@@ -4,7 +4,7 @@
         <tr>
             <th colspan="2">
                 <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0101_icon.png"/>
-                Commander Survival Kit Research
+                Tech 1 Light Jetpack Ambush Bot
             </th>
         </tr>
         <tr>
