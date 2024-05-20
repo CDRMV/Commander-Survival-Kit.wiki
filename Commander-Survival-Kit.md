@@ -210,6 +210,162 @@ Version 18 contains the following units:
     </tr>
 </table>
 
+<table>
+    <tr>
+        <td rowspan="6"><img src="icons/T1.png" title="T1" /></td>
+        <td><a href="DCES0103"><img src="icons/units/unidentified_icon.png" title="Tech 1 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCES0203"><img src="icons/units/unidentified_icon.png" title="Tech 1 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCES0304"><img src="icons/units/unidentified_icon.png" title="Tech 1 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCESX0102"><img src="icons/units/unidentified_icon.png" title="Tech 1 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCESX0205"><img src="icons/units/unidentified_icon.png" title="Tech 1 Dropcontainer" width="64px" /></a></td>
+        <td><a href="UEFS0100"><img src="icons/units/unidentified_icon.png" title="Tech 1 Calls in a salvo of mortar shells." width="64px" /></a></td>
+        <td><a href="UERL0101"><img src="icons/units/unidentified_icon.png" title="Tech 1 Land Scout" width="64px" /></a></td>
+        <td><a href="UERL0103"><img src="icons/units/unidentified_icon.png" title="Tech 1 Mobile Light Artillery" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><a href="UERL0104"><img src="icons/units/unidentified_icon.png" title="Tech 1 Mobile Anti-Air Gun" width="64px" /></a></td>
+        <td><a href="UERL0105"><img src="icons/units/unidentified_icon.png" title="Tech 1 Engineer" width="64px" /></a></td>
+        <td><a href="UERL0106"><img src="icons/units/unidentified_icon.png" title="Tech 1 Light Assault Bot" width="64px" /></a></td>
+        <td><a href="UERL0201"><img src="icons/units/unidentified_icon.png" title="Tech 1 Medium Tank" width="64px" /></a></td>
+        <td><a href="UERS0103"><img src="icons/units/unidentified_icon.png" title="Tech 1 Frigate" width="64px" /></a></td>
+        <td><a href="UERS0203"><img src="icons/units/unidentified_icon.png" title="Tech 1 Attack Submarine" width="64px" /></a></td>
+        <td><a href="UEFSRF0100"><img src="icons/units/unidentified_icon.png" title="Tech 1 Calls in a salvo of light plasma projectiles." width="64px" /></a></td>
+        <td><a href="UEFSSP0100"><img src="icons/units/unidentified_icon.png" title="Tech 1 Calls in 5 of napalm shells (1 Capsule)." width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><a href="USX0050"><img src="icons/units/unidentified_icon.png" title="Tech 1 In Development" width="64px" /></a></td>
+        <td><a href="USX0100"><img src="icons/units/unidentified_icon.png" title="Tech 1 In Development" width="64px" /></a></td>
+        <td><a href="USX0200"><img src="icons/units/unidentified_icon.png" title="Tech 1 In Development" width="64px" /></a></td>
+        <td><a href="USX0300"><img src="icons/units/unidentified_icon.png" title="Tech 1 In Development" width="64px" /></a></td>
+        <td><a href="USX0400"><img src="icons/units/unidentified_icon.png" title="Tech 1 In Development" width="64px" /></a></td>
+        <td><a href="UWX0100"><img src="icons/units/unidentified_icon.png" title="Tech 1 Snowstorm" width="64px" /></a></td>
+        <td><a href="UWX0200"><img src="icons/units/unidentified_icon.png" title="Tech 1 Thunderstorm" width="64px" /></a></td>
+        <td><a href="UWX0300"><img src="icons/units/unidentified_icon.png" title="Tech 1 Acid rain storm" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><a href="UWX0400"><img src="icons/units/unidentified_icon.png" title="Tech 1 Super Cell(F3)" width="64px" /></a></td>
+        <td><a href="UWX0500"><img src="icons/units/unidentified_icon.png" title="Tech 1 Super Cell(F5)" width="64px" /></a></td>
+        <td><a href="UEFSB0100"><img src="icons/units/unidentified_icon.png" title="Tech 1 Calls in a single Hiro Plasma Beam." width="64px" /></a></td>
+        <td><a href="UEFSB0300"><img src="icons/units/unidentified_icon.png" title="Tech 1 Calls in a Mix of Hiro Plasma and Orbital Beams." width="64px" /></a></td>
+        <td><a href="UEFSM0100"><img src="icons/units/unidentified_icon.png" title="Tech 1 Calls in a salvo of three tactical missiles." width="64px" /></a></td>
+        <td><a href="UEFSN0100"><img src="icons/units/unidentified_icon.png" title="Tech 1 Calls in a battleship turret salvo." width="64px" /></a></td>
+        <td><a href="UEFSAS01"><img src="icons/units/unidentified_icon.png" title="Tech 1 Attack Bomber" width="64px" /></a></td>
+        <td><a href="UEA0107b"><img src="icons/units/unidentified_icon.png" title="Tech 1 Light Air Transport" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><a href="UTX0400inactive"><img src="icons/units/unidentified_icon.png" title="Tech 1 Vulcano" width="64px" /></a></td>
+        <td><a href="UTX0100"><img src="icons/units/unidentified_icon.png" title="Tech 1 Earthquake" width="64px" /></a></td>
+        <td><a href="UTX0400"><img src="icons/units/unidentified_icon.png" title="Tech 1 Vulcano" width="64px" /></a></td>
+        <td><a href="UEAR0101"><img src="icons/units/unidentified_icon.png" title="Tech 1 Air Scout" width="64px" /></a></td>
+        <td><a href="UEAR0102"><img src="icons/units/unidentified_icon.png" title="Tech 1 Interceptor" width="64px" /></a></td>
+        <td><a href="UEAR0103"><img src="icons/units/unidentified_icon.png" title="Tech 1 Attack Bomber" width="64px" /></a></td>
+        <td><a href="UEAR0107"><img src="icons/units/unidentified_icon.png" title="Tech 1 Light Air Transport" width="64px" /></a></td>
+        <td><a href="UEFSAS1001"><img src="icons/units/unidentified_icon.png" title="Tech 1 Air Strike" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><a href="UEFSAS1005"><img src="icons/units/unidentified_icon.png" title="Tech 1 Air Strike" width="64px" /></a></td>
+        <td><a href="UEFSAS1010"><img src="icons/units/unidentified_icon.png" title="Tech 1 Air Strike" width="64px" /></a></td>
+        <td><a href="UEFSAS1015"><img src="icons/units/unidentified_icon.png" title="Tech 1 Air Strike" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td rowspan="4"><img src="icons/T2.png" title="T2" /></td>
+        <td><a href="UEB8500"><img src="icons/units/unidentified_icon.png" title="Tech 2 UEF Command Center" width="64px" /></a></td>
+        <td><a href="UEB8501"><img src="icons/units/unidentified_icon.png" title="Tech 2 UEF Tactical Center" width="64px" /></a></td>
+        <td><a href="DCES0201"><img src="icons/units/unidentified_icon.png" title="Tech 2 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCES0202"><img src="icons/units/unidentified_icon.png" title="Tech 2 Dropcontainer" width="64px" /></a></td>
+        <td><a href="UEFSAS02"><img src="icons/units/unidentified_icon.png" title="Tech 2 Bomber" width="64px" /></a></td>
+        <td><a href="UEFS0200"><img src="icons/units/unidentified_icon.png" title="Tech 2 Calls in a Salvo of armor piercing shells." width="64px" /></a></td>
+        <td><a href="UERL0111"><img src="icons/units/unidentified_icon.png" title="Tech 2 Mobile Missile Launcher" width="64px" /></a></td>
+        <td><a href="UERL0202"><img src="icons/units/unidentified_icon.png" title="Tech 2 Heavy Tank" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><a href="UERL0203"><img src="icons/units/unidentified_icon.png" title="Tech 2 Amphibious Tank" width="64px" /></a></td>
+        <td><a href="UERL0204"><img src="icons/units/unidentified_icon.png" title="Tech 2 Gatling Bot" width="64px" /></a></td>
+        <td><a href="UERL0205"><img src="icons/units/unidentified_icon.png" title="Tech 2 Mobile AA Flak Artillery" width="64px" /></a></td>
+        <td><a href="UERL0307"><img src="icons/units/unidentified_icon.png" title="Tech 2 Mobile Shield Generator" width="64px" /></a></td>
+        <td><a href="UERS0201"><img src="icons/units/unidentified_icon.png" title="Tech 2 Destroyer" width="64px" /></a></td>
+        <td><a href="UERS0202"><img src="icons/units/unidentified_icon.png" title="Tech 2 Cruiser" width="64px" /></a></td>
+        <td><a href="UEFSRF0200"><img src="icons/units/unidentified_icon.png" title="Tech 2 Calls in a Salvo of advanced light plasma projectiles." width="64px" /></a></td>
+        <td><a href="UEFSSP0200"><img src="icons/units/unidentified_icon.png" title="Tech 2 Calls in 7 of napalm shells (1 Capsule)." width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><a href="UEFSB0200"><img src="icons/units/unidentified_icon.png" title="Tech 2 Calls in a single Hiro Plasma Beam." width="64px" /></a></td>
+        <td><a href="UEFSM0200"><img src="icons/units/unidentified_icon.png" title="Tech 2 Calls in a salvo of six tactical missiles." width="64px" /></a></td>
+        <td><a href="UEFSN0200"><img src="icons/units/unidentified_icon.png" title="Tech 2 Calls in a salvo from two Battleship turrets." width="64px" /></a></td>
+        <td><a href="UERSX0102"><img src="icons/units/unidentified_icon.png" title="Tech 2 Torpedoboat" width="64px" /></a></td>
+        <td><a href="UERSX0205"><img src="icons/units/unidentified_icon.png" title="Tech 2 Shieldboat" width="64px" /></a></td>
+        <td><a href="UEA0104b"><img src="icons/units/unidentified_icon.png" title="Tech 2 Air Transport" width="64px" /></a></td>
+        <td><a href="UEAR0104"><img src="icons/units/unidentified_icon.png" title="Tech 2 Air Transport" width="64px" /></a></td>
+        <td><a href="UEAR0202"><img src="icons/units/unidentified_icon.png" title="Tech 2 Fighter/Bomber" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><a href="UEAR0203"><img src="icons/units/unidentified_icon.png" title="Tech 2 Gunship" width="64px" /></a></td>
+        <td><a href="UEAR0204"><img src="icons/units/unidentified_icon.png" title="Tech 2 Torpedo Bomber" width="64px" /></a></td>
+        <td><a href="UEFSAS2001"><img src="icons/units/unidentified_icon.png" title="Tech 2 Medium Air Strike" width="64px" /></a></td>
+        <td><a href="UEFSAS2005"><img src="icons/units/unidentified_icon.png" title="Tech 2 Medium Air Strike" width="64px" /></a></td>
+        <td><a href="UEFSAS2010"><img src="icons/units/unidentified_icon.png" title="Tech 2 Medium Air Strike" width="64px" /></a></td>
+        <td><a href="UEFSAS2015"><img src="icons/units/unidentified_icon.png" title="Tech 2 Medium Air Strike" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td rowspan="6"><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="DCEL0101"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCEL0103"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCEL0104"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCEL0105"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCEL0106"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCEL0111"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCEL0201"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCEL0202"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><a href="DCEL0203"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCEL0204"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCEL0205"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCEL0303"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCEL0304"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCEL0305"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCEL0306"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCEL0307"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><a href="DCEL0105b"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCEL0203b"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+        <td><a href="DCEL0305b"><img src="icons/units/unidentified_icon.png" title="Tech 3 Dropcontainer" width="64px" /></a></td>
+        <td><a href="UEFS0300"><img src="icons/units/unidentified_icon.png" title="Tech 3 Calls in a salvo of antimatter grenades." width="64px" /></a></td>
+        <td><a href="UEFS0301"><img src="icons/units/unidentified_icon.png" title="Tech 3 Calls in a salvo of heavy antimatter grenades." width="64px" /></a></td>
+        <td><a href="UEFS0400"><img src="icons/units/unidentified_icon.png" title="Tech 3 Calls in a super heavy antimatter grenade." width="64px" /></a></td>
+        <td><a href="UERL0303"><img src="icons/units/unidentified_icon.png" title="Tech 3 Heavy Assault Bot" width="64px" /></a></td>
+        <td><a href="UERL0304"><img src="icons/units/unidentified_icon.png" title="Tech 3 Mobile Heavy Artillery" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><a href="UERL0305"><img src="icons/units/unidentified_icon.png" title="Tech 3 Armored Assault Bot" width="64px" /></a></td>
+        <td><a href="UERL0306"><img src="icons/units/unidentified_icon.png" title="Tech 3 Mobile Missile Platform" width="64px" /></a></td>
+        <td><a href="UERS0304"><img src="icons/units/unidentified_icon.png" title="Tech 3 Strategic Missile Submarine" width="64px" /></a></td>
+        <td><a href="UEFSRF0300"><img src="icons/units/unidentified_icon.png" title="Tech 3 Calls in a salvo of advanced plasma projectiles." width="64px" /></a></td>
+        <td><a href="UEFSRF0301"><img src="icons/units/unidentified_icon.png" title="Tech 3 Calls in a salvo of heavy plasma projectiles." width="64px" /></a></td>
+        <td><a href="UEFSRF0400"><img src="icons/units/unidentified_icon.png" title="Tech 3 Calls in a salvo of experimental plasma projectiles." width="64px" /></a></td>
+        <td><a href="UEFSSP0300"><img src="icons/units/unidentified_icon.png" title="Tech 3 Calls in 19 of napalm shells (2 capsules)." width="64px" /></a></td>
+        <td><a href="UEFSSP0301"><img src="icons/units/unidentified_icon.png" title="Tech 3 Calls in a Blu 3000 Napalm Shell." width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><a href="UEFSSP0302"><img src="icons/units/unidentified_icon.png" title="Tech 3 Calls in a Blu 4000 Napalm Shell." width="64px" /></a></td>
+        <td><a href="UEFSB0301"><img src="icons/units/unidentified_icon.png" title="Tech 3 Calls in a Mix of Hiro Plasma and Orbital Beams." width="64px" /></a></td>
+        <td><a href="UEFSB0302"><img src="icons/units/unidentified_icon.png" title="Tech 3 Calls in a single Orbital Plasma Beam." width="64px" /></a></td>
+        <td><a href="UEFSM0300"><img src="icons/units/unidentified_icon.png" title="Tech 3 Calls in a salvo of three tactical nuke missiles." width="64px" /></a></td>
+        <td><a href="UEFSN0300"><img src="icons/units/unidentified_icon.png" title="Tech 3 Calls in a salvo of all turrets from a battleship." width="64px" /></a></td>
+        <td><a href="UEFSAS03"><img src="icons/units/unidentified_icon.png" title="Tech 3 Strategic Bomber" width="64px" /></a></td>
+        <td><a href="UEAR0302"><img src="icons/units/unidentified_icon.png" title="Tech 3 Spy Plane" width="64px" /></a></td>
+        <td><a href="UEAR0303"><img src="icons/units/unidentified_icon.png" title="Tech 3 Strategic Bomber" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><a href="UEAR0305"><img src="icons/units/unidentified_icon.png" title="Tech 3 Heavy Gunship" width="64px" /></a></td>
+        <td><a href="UEFSAS3001"><img src="icons/units/unidentified_icon.png" title="Tech 3 Heavy Air Strike" width="64px" /></a></td>
+        <td><a href="UEFSAS3005"><img src="icons/units/unidentified_icon.png" title="Tech 3 Heavy Air Strike" width="64px" /></a></td>
+        <td><a href="UEFSAS3010"><img src="icons/units/unidentified_icon.png" title="Tech 3 Heavy Air Strike" width="64px" /></a></td>
+        <td><a href="UEFSAS3015"><img src="icons/units/unidentified_icon.png" title="Tech 3 Heavy Air Strike" width="64px" /></a></td>
+    </tr>
+</table>
+
 ### Aeon
 <table>
     <tr>
