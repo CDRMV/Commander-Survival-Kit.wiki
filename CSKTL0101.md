@@ -26,6 +26,17 @@
             <td align="right"><strong>Faction:</strong></td>
             <td>UEF</td>
         </tr>
+        <tr>
+            <td align="right"><strong>Tech level:</strong></td>
+            <td><a href="Commander Survival Kit Units">Commander Survival Kit Units</a></td>
+        </tr>
+        <tr>
+            <td align="right"></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Faction:</strong></td>
+            <td>UEF</td>
+        </tr>
     </tbody>
 </table>
 
