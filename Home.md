@@ -1,7 +1,7 @@
 <brewwikihome>
 <table align="center">
 <tr>
-<th align="center"><a href="Commander Survival Kit"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/images/mods/commander-survival-kit.png" title="Commander Survival Kit" /></a></th>
+<th align="center"><a href="Commander Survival Kit"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/images/mods/commander-survival-kit.png" title="Commander Survival Kit" /></a></th>
 <th align="center"><a href="Commander Survival Kit Units"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/images/mods/commander-survival-kit-units.png" width="160px" title="Commander Survival Kit Units" /></a></th>
 <th align="center"><a href="Commander Survival Kit Research"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/images/mods/commander-survival-kit-research.png" title="Commander Survival Kit Research" /></a></th></tr>
 <tr>
