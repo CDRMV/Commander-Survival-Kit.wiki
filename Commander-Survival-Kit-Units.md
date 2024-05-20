@@ -67,7 +67,10 @@
 
 1. – <a href="#history">History</a>
 2. – <a href="#units">Units</a>
-
+    * – <a href="#uef">UEF</a>
+    * – <a href="#aeon">Aeon</a>
+    * – <a href="#cybran">Cybran</a>
+3. – <a href="#blueprint merges">Blueprint merges</a>
 </details>
 </brewwikitoc>
 </brewwikileadtext>
