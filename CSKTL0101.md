@@ -78,7 +78,13 @@
 
 
 <brewwikitoc>
+<details>
+<summary>Contents</summary>
 
+1. – <a href="#units">Units</a>
+2. – <a href="#blueprint-merges">Blueprint merges</a>
+
+</details>
 
 </brewwikitoc>
 </brewwikileadtext>
