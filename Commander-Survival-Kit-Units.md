@@ -25,7 +25,7 @@
         <tr><td align="center" colspan="2"><strong>Unit counts:</strong></td></tr>
         <tr>
             <td align="right"><strong>UEF:</strong></td>
-            <td>56</td>
+            <td>53</td>
         </tr>
         <tr>
             <td align="right"><strong>Aeon:</strong></td>
