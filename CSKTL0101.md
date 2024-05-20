@@ -5,15 +5,15 @@
 <table align="right">
     <thead>
         <tr>
-            <th colspan="2">
+            <td>
                 <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0101_icon.png"/>
-            </th>
-            <th colspan="2">
+            </td>
+            <td>
                 Unit Name Tech 1 Light Jetpack Ambush Bot
-            </th>
-            <th colspan="2">
+            </td>
+            <td>
                 <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/strategicicons/icon_bot1_directfire_rest.png"/>
-            </th>
+            </td>
         </tr>
         <tr>
             <th colspan="2">
