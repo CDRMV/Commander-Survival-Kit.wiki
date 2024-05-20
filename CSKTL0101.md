@@ -37,6 +37,10 @@
             <td align="right"><strong>Health:</strong></td>
             <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png"</img src> </td>
         </tr>
+        <tr>
+            <td align="right"><strong>Armour:</strong></td>
+            <td></td>
+        </tr>
     </tbody>
 </table>
 
