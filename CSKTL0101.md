@@ -75,7 +75,7 @@
 
 </brewwikimodinfobox>
 <brewwikileadtext>
-
+## Abilities
 
 <brewwikitoc>
 <details>
