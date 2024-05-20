@@ -33,7 +33,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Cybran:</strong></td>
-            <td>36</td>
+            <td>24</td>
         </tr>
         <tr>
             <td align="right"><strong>Seraphim:</strong></td>
