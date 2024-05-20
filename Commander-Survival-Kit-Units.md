@@ -137,21 +137,21 @@ Version 1 contains the following units:
         <td><a href="CSKTA0310"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Heavy Missile Gunship" width="64px" /></a></td>
     </tr>
     <tr>
-        <td><a href="CSKTA0311"><img src="icons/units/unidentified_icon.png" title="Tech 3 Groundattack Fighter" width="64px" /></a></td>
-        <td><a href="CSKTA0312"><img src="icons/units/unidentified_icon.png" title="Tech 3 Heavy Bomber" width="64px" /></a></td>
-        <td><a href="CSKTA0313"><img src="icons/units/unidentified_icon.png" title="Tech 3 Patrol Gunship" width="64px" /></a></td>
-        <td><a href="CSKTA0314"><img src="icons/units/unidentified_icon.png" title="Tech 3 Advanced Strategic Bomber" width="64px" /></a></td>
-        <td><a href="CSKTS0302"><img src="icons/units/unidentified_icon.png" title="Tech 3 Aircraft Carrier" width="64px" /></a></td>
-        <td><a href="CSKTS0303"><img src="icons/units/unidentified_icon.png" title="Tech 3 Amphibious Assault Ship" width="64px" /></a></td>
-        <td><a href="CSKTL0317"><img src="icons/units/unidentified_icon.png" title="Tech 3 Mobile Medium Maser Cannon" width="64px" /></a></td>
+        <td><a href="CSKTA0311"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Groundattack Fighter" width="64px" /></a></td>
+        <td><a href="CSKTA0312"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Heavy Bomber" width="64px" /></a></td>
+        <td><a href="CSKTA0313"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Patrol Gunship" width="64px" /></a></td>
+        <td><a href="CSKTA0314"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Advanced Strategic Bomber" width="64px" /></a></td>
+        <td><a href="CSKTS0302"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Aircraft Carrier" width="64px" /></a></td>
+        <td><a href="CSKTS0303"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Amphibious Assault Ship" width="64px" /></a></td>
+        <td><a href="CSKTL0317"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Mobile Medium Maser Cannon" width="64px" /></a></td>
     </tr>
     <tr>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T4.png" title="T4" width="64px" /></td>
-        <td><a href="UEBTB0400"><img src="icons/units/unidentified_icon.png" title="Experimental Lightning Cannon" width="64px" /></a></td>
-        <td><a href="CSKTL0400"><img src="icons/units/unidentified_icon.png" title="Experimental Assault Mech" width="64px" /></a></td>
-        <td><a href="CSKTS0400"><img src="icons/units/unidentified_icon.png" title="Experimental Battlecruiser" width="64px" /></a></td>
-        <td><a href="CSKTA0400"><img src="icons/units/unidentified_icon.png" title="Experimental Bomber" width="64px" /></a></td>
-        <td><a href="CSKTA0401"><img src="icons/units/unidentified_icon.png" title="Experimental Gunship" width="64px" /></a></td>
+        <td><a href="UEBTB0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Lightning Cannon" width="64px" /></a></td>
+        <td><a href="CSKTL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Assault Mech" width="64px" /></a></td>
+        <td><a href="CSKTS0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Battlecruiser" width="64px" /></a></td>
+        <td><a href="CSKTA0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Bomber" width="64px" /></a></td>
+        <td><a href="CSKTA0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Gunship" width="64px" /></a></td>
     </tr>
 </table>
 
