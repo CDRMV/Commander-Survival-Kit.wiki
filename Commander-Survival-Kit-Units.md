@@ -81,7 +81,7 @@ Version 1 contains the following units:
 ### UEF
 <table>
     <tr>
-        <td><img src="icons/T1.png" title="T1" /></td>
+        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T1.png" title="T1" /></td>
         <td><a href="UEBTB0102"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 1 Light Vehicle Bunker" width="64px" /></a></td>
         <td><a href="CSKTL0100"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 1 Light Mobile Maser Cannon" width="64px" /></a></td>
         <td><a href="CSKTL0101"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 1 Light Jetpack Ambush Bot" width="64px" /></a></td>
