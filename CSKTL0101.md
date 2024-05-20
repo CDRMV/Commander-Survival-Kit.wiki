@@ -28,7 +28,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
-            <td><a href="Commander Survival Kit Units">Commander Survival Kit Units</a></td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" 1</td>
         </tr>
         <tr>
             <td align="right"></td>
