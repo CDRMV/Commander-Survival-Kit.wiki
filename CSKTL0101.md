@@ -97,8 +97,8 @@
 <table>
     <tr>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/move.png" title="Move"/></td>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="T1"/></td>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="T1"/></td>
+        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/patrol.png" title="Patrol"/></td>
+        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/attack.png" title="Attack"/></td>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="T1"/></td>
     </tr>
 </table>
