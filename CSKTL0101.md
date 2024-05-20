@@ -41,6 +41,31 @@
             <td align="right"><strong>Armour:</strong></td>
             <td></td>
         </tr>
+        <tr>
+            <td align="right"><strong>Energy Cost:</strong></td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png"</img src> </td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Mass Cost:</strong></td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png"</img src> </td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build time:</strong></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Vision radius:</strong></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Motion type:</strong></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Wreckage:</strong></td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png"</img src> </td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png"</img src> </td>
+        </tr>
     </tbody>
 </table>
 
