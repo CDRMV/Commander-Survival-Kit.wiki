@@ -209,7 +209,10 @@ Version 1 contains the following units:
     <tr>
         <td><a href="CSKCL0306"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Mobile Missile Battery" width="64px" /></a></td>
         <td><a href="CSKCL0307"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Advanced Mobile Bomb" width="64px" /></a></td>
-        <td><a href="CSKCA0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Advanced Gunship" width="64px" /></a></td>
+        <td><a href="CSKCA0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Advanced Gunship"
+ width="64px" /></a></td>
+        <td></td>
+        <td></td>
     </tr>
     <tr>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T4.png" title="T4" /></td>
