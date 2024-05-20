@@ -66,7 +66,7 @@
     * – <a href="#aeon">Aeon</a>
     * – <a href="#cybran">Cybran</a>
 2. – <a href="#blueprint-merges">Blueprint merges</a>
-    * – <a href="#other-1">Other</a>
+    * – <a href="#units">Units</a>
 </details>
 </brewwikitoc>
 </brewwikileadtext>
