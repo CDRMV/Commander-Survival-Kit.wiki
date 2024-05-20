@@ -77,10 +77,10 @@
 
 <brewwikimodunits>
 
+## History
+
 ## Units
 Version 1 contains the following units:
-
-### History
 
 ### UEF
 <table>
