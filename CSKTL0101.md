@@ -87,7 +87,7 @@
 
 </brewwikitoc>
 </brewwikileadtext>
-
+... is a UEF ... included in C.S.K. Units. It is classified as a Tech 1 ..... <br></br>The build description for this unit is:
 <brewwikimodunits>
 
 ### Abilities
