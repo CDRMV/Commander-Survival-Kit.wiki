@@ -7,10 +7,11 @@
         <tr>
             <td>
                 <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0101_icon.png"/>
+            </td>
             <td>
                 Unit Name <br></br>Tech 1 Light Jetpack Ambush Bot
             </td>
-  
+            <td>
                 <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/strategicicons/icon_bot1_directfire_rest.png"/>
             </td>
         </tr>
