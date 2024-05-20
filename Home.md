@@ -1,6 +1,6 @@
 <brewwikihome>
 Welcome to the Commander Survival Kit Project Wikipedia
-The Commander Survival Kit Project is an Collection of 3 Modifications for the Game Supreme Commander Forged Alliance. 
+This Project is an Collection of 3 Modifications for the Game Supreme Commander Forged Alliance. 
 
 Commander Survival Kit (short C.S.K.) is the official Project Name of the Reinforcement and Fire Support Manager Sim Mod for the Game Supreme Commander Forged Alliance. This Sim Mod adds two new Managers into the game, which makes it possibile to call Reinforcements and Weapon Barrages as Fire Support. This gives the Player new Options to interact with the Game directly and help his Units/Armies in Battle with additional Units or Backup. C.S.K. is designed to be used in the Campaign, FAF Survival Mode or agianst Survival related AI's in General but can be used in regular Skirmish or Multiplayer Battles as Well.
 
