@@ -29,7 +29,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Aeon:</strong></td>
-            <td>13</td>
+            <td>16</td>
         </tr>
         <tr>
             <td align="right"><strong>Cybran:</strong></td>
@@ -45,7 +45,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Total:</strong></td>
-            <td>109</td>
+            <td>93</td>
         </tr>
     </tbody>
 </table>
