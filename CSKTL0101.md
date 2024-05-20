@@ -96,7 +96,7 @@
 
 <table>
     <tr>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="T1"/></td>
+        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/move.png" title="Move"/></td>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="T1"/></td>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="T1"/></td>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="T1"/></td>
