@@ -18,6 +18,14 @@
             <td>CDRMV</td>
         </tr>
         <tr>
+            <td align="right"><strong>Status:</strong></td>
+            <td>In Development</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>In Early Access:</strong></td>
+            <td>Yes</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Version:</strong></td>
             <td>1</td>
         </tr>
