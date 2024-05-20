@@ -183,22 +183,18 @@ Version 1 contains the following units:
 <table>
     <tr>
         <td><img src="icons/T1.png" title="T1" /></td>
-        <td><a href="URBCB0102"><img src="icons/units/unidentified_icon.png" title="Tech 1 Light Vehicle Bunker" width="64px" /></a></td>
-        <td><a href="URFSSP01XX"><img src="icons/units/unidentified_icon.png" title="Tech 1 Nanites" width="64px" /></a></td>
+        <td><a href="URBCB0102"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 1 Light Vehicle Bunker" width="64px" /></a></td>
     </tr>
     <tr>
         <td rowspan="2"><img src="icons/T2.png" title="T2" /></td>
-        <td><a href="URBCB0201a"><img src="icons/units/unidentified_icon.png" title="Tech 2 Laser Fence Beam Dummy" width="64px" /></a></td>
-        <td><a href="URBCB0201b"><img src="icons/units/unidentified_icon.png" title="Tech 2 Laser Fence Beam Dummy" width="64px" /></a></td>
-        <td><a href="URBCB0201"><img src="icons/units/unidentified_icon.png" title="Tech 2 Laser Fence" width="64px" /></a></td>
-        <td><a href="CSKCL0201"><img src="icons/units/unidentified_icon.png" title="Tech 2 Shredder Drone" width="64px" /></a></td>
-        <td><a href="CSKCL0202"><img src="icons/units/unidentified_icon.png" title="Tech 2 Assault Bot" width="64px" /></a></td>
-        <td><a href="CSKCL0203"><img src="icons/units/unidentified_icon.png" title="Tech 2 Tank Bot" width="64px" /></a></td>
-        <td><a href="CSKCA0200"><img src="icons/units/unidentified_icon.png" title="Tech 2 Advanced Gunship" width="64px" /></a></td>
+        <td><a href="URBCB0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Laser Fence" width="64px" /></a></td>
+        <td><a href="CSKCL0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Shredder Drone" width="64px" /></a></td>
+        <td><a href="CSKCL0202"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Assault Bot" width="64px" /></a></td>
+        <td><a href="CSKCL0203"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Tank Bot" width="64px" /></a></td>
+        <td><a href="CSKCA0200"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Advanced Gunship" width="64px" /></a></td>
     </tr>
     <tr>
-        <td><a href="CSKCS0220"><img src="icons/units/unidentified_icon.png" title="Tech 2 Mobile Naval Weapon Platform" width="64px" /></a></td>
-        <td><a href="URFSSP02XX"><img src="icons/units/unidentified_icon.png" title="Tech 2 Nanites" width="64px" /></a></td>
+        <td><a href="CSKCS0220"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Mobile Naval Weapon Platform" width="64px" /></a></td>
     </tr>
     <tr>
         <td rowspan="3"><img src="icons/T3.png" title="T3" /></td>
