@@ -130,14 +130,14 @@ Version 1 contains the following units:
         <td><a href="CSKTL0318"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Heavy Flamethrower Tank" width="64px" /></a></td>
     </tr>
     <tr>
-        <td><a href="CSKTL0319"><img src="icons/units/unidentified_icon.png" title="Tech 3 Mobile AA Flak Artillery" width="64px" /></a></td>
-        <td><a href="CSKTL0320"><img src="icons/units/unidentified_icon.png" title="Tech 3 Drill Tank" width="64px" /></a></td>
-        <td><a href="CSKTL0321"><img src="icons/units/unidentified_icon.png" title="Tech 3 Mobile Armored Railgun" width="64px" /></a></td>
-        <td><a href="CSKTL0323"><img src="icons/units/unidentified_icon.png" title="Tech 3 Super Heavy Assault Tank" width="64px" /></a></td>
-        <td><a href="CSKTL0324"><img src="icons/units/unidentified_icon.png" title="Tech 3 Mobile Anti Air Missile System" width="64px" /></a></td>
-        <td><a href="CSKTS0300"><img src="icons/units/unidentified_icon.png" title="Tech 3 Guided Missile Destroyer" width="64px" /></a></td>
-        <td><a href="CSKTS0301"><img src="icons/units/unidentified_icon.png" title="Tech 3 Advanced Battleship" width="64px" /></a></td>
-        <td><a href="CSKTA0310"><img src="icons/units/unidentified_icon.png" title="Tech 3 Heavy Missile Gunship" width="64px" /></a></td>
+        <td><a href="CSKTL0319"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Mobile AA Flak Artillery" width="64px" /></a></td>
+        <td><a href="CSKTL0320"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Drill Tank" width="64px" /></a></td>
+        <td><a href="CSKTL0321"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Mobile Armored Railgun" width="64px" /></a></td>
+        <td><a href="CSKTL0323"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Super Heavy Assault Tank" width="64px" /></a></td>
+        <td><a href="CSKTL0324"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Mobile Anti Air Missile System" width="64px" /></a></td>
+        <td><a href="CSKTS0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Guided Missile Destroyer" width="64px" /></a></td>
+        <td><a href="CSKTS0301"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Advanced Battleship" width="64px" /></a></td>
+        <td><a href="CSKTA0310"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Heavy Missile Gunship" width="64px" /></a></td>
     </tr>
     <tr>
         <td><a href="CSKTA0311"><img src="icons/units/unidentified_icon.png" title="Tech 3 Groundattack Fighter" width="64px" /></a></td>
@@ -161,14 +161,14 @@ Version 1 contains the following units:
 ### Aeon
 <table>
     <tr>
-        <td><img src="icons/T2.png" title="T2" /></td>
+        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T2.png" title="T2" /></td>
         <td><a href="UABAB0201a"><img src="icons/units/unidentified_icon.png" title="Tech 2 Laser Fence Beam Dummy" width="64px" /></a></td>
         <td><a href="UABAB0201b"><img src="icons/units/unidentified_icon.png" title="Tech 2 Laser Fence Beam Dummy" width="64px" /></a></td>
         <td><a href="UABAB0201"><img src="icons/units/unidentified_icon.png" title="Tech 2 Laser Fence" width="64px" /></a></td>
         <td><a href="CSKAA0200"><img src="icons/units/unidentified_icon.png" title="Tech 2 Bomber" width="64px" /></a></td>
     </tr>
     <tr>
-        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T3.png" title="T3" /></td>
         <td><a href="UABAB0300"><img src="icons/units/unidentified_icon.png" title="Tech 3 Beam Defense" width="64px" /></a></td>
         <td><a href="CSKAL0300"><img src="icons/units/unidentified_icon.png" title="Tech 3 Siege Tripod" width="64px" /></a></td>
         <td><a href="CSKAL0302"><img src="icons/units/unidentified_icon.png" title="Tech 3 Assault Tripod" width="64px" /></a></td>
@@ -178,7 +178,7 @@ Version 1 contains the following units:
         <td><a href="CSKAL0304"><img src="icons/units/unidentified_icon.png" title="Tech 3 Ambush Droid" width="64px" /></a></td>
     </tr>
     <tr>
-        <td><img src="icons/T4.png" title="T4" /></td>
+        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T4.png" title="T4" /></td>
         <td><a href="CSKAL0404"><img src="icons/units/unidentified_icon.png" title="Experimental Quadruped Fortress" width="64px" /></a></td>
         <td><a href="CSKAL0400"><img src="icons/units/unidentified_icon.png" title="Experimental Habitat Walker" width="64px" /></a></td>
         <td><a href="CSKAL0401"><img src="icons/units/unidentified_icon.png" title="Experimental Assembly Walker" width="64px" /></a></td>
