@@ -18,7 +18,7 @@
             <td>CDRMV</td>
         </tr>
         <tr>
-            <td align="right"><strong>Released Version:</strong></td>
+            <td align="right"><strong>Recent Version:</strong></td>
             <td>17</td>
         </tr>
         <tr>
