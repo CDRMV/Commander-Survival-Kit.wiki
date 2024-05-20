@@ -174,10 +174,10 @@ Version 1 contains the following units:
     </tr>
     <tr>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T4.png" title="T4" /></td>
-        <td><a href="CSKAL0404"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wikiicons/units/unidentified_icon.png" title="Experimental Quadruped Fortress" width="64px" /></a></td>
-        <td><a href="CSKAL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wikiicons/units/unidentified_icon.png" title="Experimental Habitat Walker" width="64px" /></a></td>
-        <td><a href="CSKAL0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wikiicons/units/unidentified_icon.png" title="Experimental Assembly Walker" width="64px" /></a></td>
-        <td><a href="CSKAL0402"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wikiicons/units/unidentified_icon.png" title="Experimental Assault Tripod" width="64px" /></a></td>
+        <td><a href="CSKAL0404"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Quadruped Fortress" width="64px" /></a></td>
+        <td><a href="CSKAL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Habitat Walker" width="64px" /></a></td>
+        <td><a href="CSKAL0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Assembly Walker" width="64px" /></a></td>
+        <td><a href="CSKAL0402"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Assault Tripod" width="64px" /></a></td>
     </tr>
 </table>
 
