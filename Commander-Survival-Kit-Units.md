@@ -120,14 +120,14 @@ Version 1 contains the following units:
         <td><a href="CSKTL0302"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Devastator Truck" width="64px" /></a></td>
     </tr>
     <tr>
-        <td><a href="CSKTL0310"><img src="icons/units/unidentified_icon.png" title="Tech 3 Heavy Battle Tank" width="64px" /></a></td>
-        <td><a href="CSKTL0311"><img src="icons/units/unidentified_icon.png" title="Tech 3 Heavy Tankhunter" width="64px" /></a></td>
-        <td><a href="CSKTL0312"><img src="icons/units/unidentified_icon.png" title="Tech 3 Mobile Missile Battery" width="64px" /></a></td>
-        <td><a href="CSKTL0313"><img src="icons/units/unidentified_icon.png" title="Tech 3 Combat Scout" width="64px" /></a></td>
-        <td><a href="CSKTL0314"><img src="icons/units/unidentified_icon.png" title="Tech 3 Ammo Tank" width="64px" /></a></td>
-        <td><a href="CSKTL0315"><img src="icons/units/unidentified_icon.png" title="Tech 3 Heavy Siege Tank" width="64px" /></a></td>
-        <td><a href="CSKTL0316"><img src="icons/units/unidentified_icon.png" title="Tech 3 Mobile Heavy Maser Cannon" width="64px" /></a></td>
-        <td><a href="CSKTL0318"><img src="icons/units/unidentified_icon.png" title="Tech 3 Heavy Flamethrower Tank" width="64px" /></a></td>
+        <td><a href="CSKTL0310"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Heavy Battle Tank" width="64px" /></a></td>
+        <td><a href="CSKTL0311"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Heavy Tankhunter" width="64px" /></a></td>
+        <td><a href="CSKTL0312"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Mobile Missile Battery" width="64px" /></a></td>
+        <td><a href="CSKTL0313"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Combat Scout" width="64px" /></a></td>
+        <td><a href="CSKTL0314"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Ammo Tank" width="64px" /></a></td>
+        <td><a href="CSKTL0315"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Heavy Siege Tank" width="64px" /></a></td>
+        <td><a href="CSKTL0316"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Mobile Heavy Maser Cannon" width="64px" /></a></td>
+        <td><a href="CSKTL0318"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Heavy Flamethrower Tank" width="64px" /></a></td>
     </tr>
     <tr>
         <td><a href="CSKTL0319"><img src="icons/units/unidentified_icon.png" title="Tech 3 Mobile AA Flak Artillery" width="64px" /></a></td>
