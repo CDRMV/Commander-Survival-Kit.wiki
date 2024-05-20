@@ -144,7 +144,7 @@ Version 1 contains the following units:
         <td><a href="CSKTL0317"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Mobile Medium Maser Cannon" width="64px" /></a></td>
     </tr>
     <tr>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T4.png" title="T4"/></td>
+        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T4.png" title="T4"/></td>
         <td><a href="UEBTB0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Experimental Lightning Cannon" width="64px" /></a></td>
         <td><a href="CSKTL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Experimental Assault Mech" width="64px" /></a></td>
         <td><a href="CSKTS0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Experimental Battlecruiser" width="64px" /></a></td>
@@ -156,26 +156,26 @@ Version 1 contains the following units:
 ### Aeon
 <table>
     <tr>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T2.png" title="T2" /></td>
-        <td><a href="UABAB0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Laser Fence" width="64px" /></a></td>
-        <td><a href="CSKAA0200"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Bomber" width="64px" /></a></td>
+        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T2.png" title="T2" /></td>
+        <td><a href="UABAB0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 2 Laser Fence" width="64px" /></a></td>
+        <td><a href="CSKAA0200"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 2 Bomber" width="64px" /></a></td>
     </tr>
     <tr>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T3.png" title="T3" /></td>
-        <td><a href="UABAB0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Beam Defense" width="64px" /></a></td>
-        <td><a href="CSKAL0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Siege Tripod" width="64px" /></a></td>
-        <td><a href="CSKAL0302"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Assault Tripod" width="64px" /></a></td>
-        <td><a href="CSKAL0303"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Heavy Support Walker" width="64px" /></a></td>
-        <td><a href="CSKAS0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Advanced Battleship" width="64px" /></a></td>
-        <td><a href="CSKAL0305"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Hover Beam Tank" width="64px" /></a></td>
-        <td><a href="CSKAL0304"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Ambush Droid" width="64px" /></a></td>
+        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T3.png" title="T3" /></td>
+        <td><a href="UABAB0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Beam Defense" width="64px" /></a></td>
+        <td><a href="CSKAL0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Siege Tripod" width="64px" /></a></td>
+        <td><a href="CSKAL0302"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Assault Tripod" width="64px" /></a></td>
+        <td><a href="CSKAL0303"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Heavy Support Walker" width="64px" /></a></td>
+        <td><a href="CSKAS0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Advanced Battleship" width="64px" /></a></td>
+        <td><a href="CSKAL0305"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Hover Beam Tank" width="64px" /></a></td>
+        <td><a href="CSKAL0304"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Ambush Droid" width="64px" /></a></td>
     </tr>
     <tr>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T4.png" title="T4" /></td>
-        <td><a href="CSKAL0404"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Quadruped Fortress" width="64px" /></a></td>
-        <td><a href="CSKAL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Habitat Walker" width="64px" /></a></td>
-        <td><a href="CSKAL0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Assembly Walker" width="64px" /></a></td>
-        <td><a href="CSKAL0402"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Assault Tripod" width="64px" /></a></td>
+        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T4.png" title="T4" /></td>
+        <td><a href="CSKAL0404"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Experimental Quadruped Fortress" width="64px" /></a></td>
+        <td><a href="CSKAL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Experimental Habitat Walker" width="64px" /></a></td>
+        <td><a href="CSKAL0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Experimental Assembly Walker" width="64px" /></a></td>
+        <td><a href="CSKAL0402"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Experimental Assault Tripod" width="64px" /></a></td>
     </tr>
 </table>
 
