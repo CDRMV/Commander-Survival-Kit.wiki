@@ -8,7 +8,7 @@
         </tr>
         <tr>
             <th colspan="2">
-                <img src="https://github.com/CDRMV/Commander-Survival-Kit/images/mods/commander-survival-kit-units.png" width="256px" />
+                <img src="images/mods/commander-survival-kit-units.png" width="256px" />
             </th>
         </tr>
     </thead>
