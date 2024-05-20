@@ -65,8 +65,6 @@
     * – <a href="#uef">UEF</a>
     * – <a href="#aeon">Aeon</a>
     * – <a href="#cybran">Cybran</a>
-    * – <a href="#seraphim">Seraphim</a>
-    * – <a href="#other">Other</a>
 2. – <a href="#blueprint-merges">Blueprint merges</a>
     * – <a href="#other-1">Other</a>
 </details>
