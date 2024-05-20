@@ -244,21 +244,7 @@ Version 1 contains the following units:
     </tr>
 </table>
 
-### Seraphim
-<table>
-    <tr>
-        <td><img src="icons/T1.png" title="T1" /></td>
-        <td><a href="XSFSSP0100b"><img src="icons/units/unidentified_icon.png" title="Tech 1 Dimensional Interference" width="64px" /></a></td>
-    </tr>
-</table>
 
-### Other
-<table>
-    <tr>
-        <td><img src="icons/T1.png" title="T1" /></td>
-        <td><a href="CSKUJP0100"><img src="icons/units/unidentified_icon.png" title="Tech 1 JetPack AirDummy" width="64px" /></a></td>
-    </tr>
-</table>
 </brewwikimodunits>
 
 <brewwikimergeunits>
