@@ -81,8 +81,8 @@
 <details>
 <summary>Contents</summary>
 
-1. – <a href="#units">Units</a>
-2. – <a href="#blueprint-merges">Blueprint merges</a>
+1. – <a href="#abilities">Abilities</a>
+2. – <a href="#Order capabilities">Order capabilities</a>
 
 </details>
 
