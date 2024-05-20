@@ -122,7 +122,7 @@ Version 1 contains the following units:
         <td><a href="CSKTL0314"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Ammo Tank" width="64px" /></a></td>
         <td><a href="CSKTL0315"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Heavy Siege Tank" width="64px" /></a></td>
         <td><a href="CSKTL0316"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Mobile Heavy Maser Cannon" width="64px" /></a></td>
-        <td><a href="CSKTL0318"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Heavy Flamethrower Tank" width="64px" /></a></td>
+        <td><a href="CSKTL0318"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Heavy Flamethrower Tank" width="64px" /></a></td>
     </tr>
     <tr>
         <td><a href="CSKTL0319"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Mobile AA Flak Artillery" width="64px" /></a></td>
@@ -145,11 +145,11 @@ Version 1 contains the following units:
     </tr>
     <tr>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T4.png" title="T4"/></td>
-        <td><a href="UEBTB0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Lightning Cannon" width="64px" /></a></td>
-        <td><a href="CSKTL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Assault Mech" width="64px" /></a></td>
-        <td><a href="CSKTS0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Battlecruiser" width="64px" /></a></td>
-        <td><a href="CSKTA0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Bomber" width="64px" /></a></td>
-        <td><a href="CSKTA0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Experimental Gunship" width="64px" /></a></td>
+        <td><a href="UEBTB0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Experimental Lightning Cannon" width="64px" /></a></td>
+        <td><a href="CSKTL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Experimental Assault Mech" width="64px" /></a></td>
+        <td><a href="CSKTS0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Experimental Battlecruiser" width="64px" /></a></td>
+        <td><a href="CSKTA0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Experimental Bomber" width="64px" /></a></td>
+        <td><a href="CSKTA0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Experimental Gunship" width="64px" /></a></td>
     </tr>
 </table>
 
