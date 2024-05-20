@@ -162,10 +162,10 @@ Version 1 contains the following units:
     </tr>
     <tr>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T3.png" title="T3" /></td>
-        <td><a href="UABAB0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UABAB0300_icon.dds" title="Tech 3 Beam Defense" width="64px" /></a></td>
-        <td><a href="CSKAL0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Siege Tripod" width="64px" /></a></td>
-        <td><a href="CSKAL0302"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Assault Tripod" width="64px" /></a></td>
-        <td><a href="CSKAL0303"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Heavy Support Walker" width="64px" /></a></td>
+        <td><a href="UABAB0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UABAB0300_icon.png" title="Tech 3 Beam Defense" width="64px" /></a></td>
+        <td><a href="CSKAL0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0300_icon.png" title="Tech 3 Siege Tripod" width="64px" /></a></td>
+        <td><a href="CSKAL0302"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0302_icon.png" title="Tech 3 Assault Tripod" width="64px" /></a></td>
+        <td><a href="CSKAL0303"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0303_icon.png" title="Tech 3 Heavy Support Walker" width="64px" /></a></td>
         <td><a href="CSKAS0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Advanced Battleship" width="64px" /></a></td>
         <td><a href="CSKAL0305"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Hover Beam Tank" width="64px" /></a></td>
         <td><a href="CSKAL0304"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 3 Ambush Droid" width="64px" /></a></td>
