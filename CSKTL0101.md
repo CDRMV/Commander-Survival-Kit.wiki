@@ -8,6 +8,7 @@
             <th colspan="2">
                 <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0101_icon.png"/>
                 Tech 1 Light Jetpack Ambush Bot
+                <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/strategicicons/icon_bot1_directfire_rest.png"/>
             </th>
         </tr>
         <tr>
