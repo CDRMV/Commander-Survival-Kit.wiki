@@ -106,6 +106,8 @@ Coming Soon
     </tr>
 </table>
 
+### Weapons
+
 </brewwikimodunits>
 
 <brewwikimergeunits>
