@@ -15,8 +15,8 @@
     </thead>
     <tbody>
         <tr>
-            <td align="right"><strong>Author:</strong></td>
-            <td>CDRMV</td>
+            <td align="right"><strong>Source:</strong></td>
+            <td><a href="Commander Survival Kit Units">Commander Survival Kit Units</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Status:</strong></td>
