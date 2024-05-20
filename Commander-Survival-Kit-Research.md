@@ -43,10 +43,6 @@
             <td align="right"><strong>Seraphim:</strong></td>
             <td>In Development</td>
         </tr>
-        <tr>
-            <td align="right"><strong>Total:</strong></td>
-            <td>0</td>
-        </tr>
         <tr><td align="center" colspan="3"></td></tr>
         <tr><td align="center" colspan="3"><strong>Unit counts:</strong></td></tr>
         <tr>
