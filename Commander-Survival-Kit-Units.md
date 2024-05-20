@@ -37,11 +37,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Seraphim:</strong></td>
-            <td>1</td>
+            <td>0</td>
         </tr>
         <tr>
-            <td align="right"><strong>Other:</strong></td>
-            <td>1</td>
+            <td align="right"><strong>Nomads:</strong></td>
+            <td>0</td>
         </tr>
         <tr>
             <td align="right"><strong>Total:</strong></td>
