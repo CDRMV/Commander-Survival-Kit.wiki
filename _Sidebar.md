@@ -113,20 +113,6 @@
 * <a href="URBCB0102" title="Comb MK I">Tech 1 Light Vehicle Bunker</a>
 </p>
 </details>
-<details>
-<summary>Seraphim</summary>
-<p>
-
-* <a href="XSFSSP0100b" title="Dimensional Interference">Tech 1 Dimensional Interference</a>
-</p>
-</details>
-<details>
-<summary>Other</summary>
-<p>
-
-* <a href="CSKUJP0100" title="CSKUJP0100">Tech 1 JetPack AirDummy</a>
-</p>
-</details>
 
 </td>
 </tr>
