@@ -159,10 +159,10 @@ Version 1 contains the following units:
 <table>
     <tr>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T2.png" title="T2" /></td>
-        <td><a href="UABAB0201a"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wikiicons/units/unidentified_icon.png" title="Tech 2 Laser Fence Beam Dummy" width="64px" /></a></td>
-        <td><a href="UABAB0201b"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wikiicons/units/unidentified_icon.png" title="Tech 2 Laser Fence Beam Dummy" width="64px" /></a></td>
-        <td><a href="UABAB0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wikiicons/units/unidentified_icon.png" title="Tech 2 Laser Fence" width="64px" /></a></td>
-        <td><a href="CSKAA0200"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wikiicons/units/unidentified_icon.png" title="Tech 2 Bomber" width="64px" /></a></td>
+        <td><a href="UABAB0201a"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Laser Fence Beam Dummy" width="64px" /></a></td>
+        <td><a href="UABAB0201b"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Laser Fence Beam Dummy" width="64px" /></a></td>
+        <td><a href="UABAB0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Laser Fence" width="64px" /></a></td>
+        <td><a href="CSKAA0200"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Bomber" width="64px" /></a></td>
     </tr>
     <tr>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T3.png" title="T3" /></td>
