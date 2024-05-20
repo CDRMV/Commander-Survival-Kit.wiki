@@ -80,19 +80,19 @@ Version 1 contains the following units:
 <table>
     <tr>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T1.png" title="T1"/></td>
-        <td><a href="UEBTB0102"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 1 Light Vehicle Bunker" width="64px" /></a></td>
-        <td><a href="CSKTL0100"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 1 Light Mobile Maser Cannon" width="64px" /></a></td>
-        <td><a href="CSKTL0101"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 1 Light Jetpack Ambush Bot" width="64px" /></a></td>
-        <td><a href="CSKTS0110"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 1 Dreadnought" width="64px" /></a></td>
+        <td><a href="UEBTB0102"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 1 Light Vehicle Bunker" width="64px" /></a></td>
+        <td><a href="CSKTL0100"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 1 Light Mobile Maser Cannon" width="64px" /></a></td>
+        <td><a href="CSKTL0101"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 1 Light Jetpack Ambush Bot" width="64px" /></a></td>
+        <td><a href="CSKTS0110"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 1 Dreadnought" width="64px" /></a></td>
     </tr>
     <tr>
         <td rowspan="2"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/T2.png" title="T2"/></td>
-        <td><a href="UEBTB0203"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Multi Defense Turret" width="64px" /></a></td>
-        <td><a href="UEBTB0200"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Lightning Cannon" width="64px" /></a></td>
-        <td><a href="UEBTB0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Flamethrower" width="64px" /></a></td>
-        <td><a href="UEBTB0202"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Shield Fence" width="64px" /></a></td>
-        <td><a href="CSKTL0200"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Amphibious Transport" width="64px" /></a></td>
-        <td><a href="CSKTL0203"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Mobile Artillery" width="64px" /></a></td>
+        <td><a href="UEBTB0203"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 2 Multi Defense Turret" width="64px" /></a></td>
+        <td><a href="UEBTB0200"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 2 Lightning Cannon" width="64px" /></a></td>
+        <td><a href="UEBTB0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 2 Flamethrower" width="64px" /></a></td>
+        <td><a href="UEBTB0202"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 2 Shield Fence" width="64px" /></a></td>
+        <td><a href="CSKTL0200"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 2 Amphibious Transport" width="64px" /></a></td>
+        <td><a href="CSKTL0203"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 2 Mobile Artillery" width="64px" /></a></td>
     </tr>
     <tr>
         <td><a href="CSKTL0204"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 2 Mobile Tactical Missile Defense" width="64px" /></a></td>
