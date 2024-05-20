@@ -83,7 +83,6 @@
     * – <a href="#uef">UEF</a>
     * – <a href="#aeon">Aeon</a>
     * – <a href="#cybran">Cybran</a>
-    * – <a href="#seraphim">Seraphim</a>
 </details>
 </brewwikitoc>
 </brewwikileadtext>
