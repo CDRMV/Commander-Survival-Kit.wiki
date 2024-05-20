@@ -51,40 +51,9 @@
 
 <brewwikimodunits>
 
-## Units
-Version 1 contains the following units:
 
-### UEF
-<table>
-    <tr>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="T1" /></td>
-        <td><a href="UEB8502"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 1 UEF Research Center" width="64px" /></a></td>
-    </tr>
-</table>
 
-### Aeon
-<table>
-    <tr>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="T1" /></td>
-        <td><a href="UAB8502"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 1 Aeon Research Center" width="64px" /></a></td>
-    </tr>
-</table>
 
-### Cybran
-<table>
-    <tr>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="T1" /></td>
-        <td><a href="URB8502"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 1 Cybran Research Center" width="64px" /></a></td>
-    </tr>
-</table>
-
-### Seraphim
-<table>
-    <tr>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="T1" /></td>
-        <td><a href="XSB8502"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Tech 1 Seraphim Research Center" width="64px" /></a></td>
-    </tr>
-</table>
 </brewwikimodunits>
 
 <brewwikimergeunits>
