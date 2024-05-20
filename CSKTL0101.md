@@ -63,7 +63,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png"</img src> 
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png"</img src><br></br> 
 <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png"</img src>
             </td>
         </tr>
