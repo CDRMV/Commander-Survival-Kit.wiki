@@ -9,8 +9,8 @@
                 <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0100_icon.png"/>
             </td>
             <td>
-                Unit Name <br></br>Tech 1 Light Jetpack Ambush Bot
-                <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/strategicicons/icon_tank1_directfire_rest.png"/>
+                Unit Name <br></br>Tech 1 Light Mobile Maser Cannon
+                <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/strategicicons/icon_land1_directfire_rest.png"/>
             </td>
         </tr>
         <tr>
