@@ -34,8 +34,8 @@
             <td align="right"></td>
         </tr>
         <tr>
-            <td align="right"><strong>Faction:</strong></td>
-            <td>UEF</td>
+            <td align="right"><strong>Health:</strong></td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png"</img src> </td>
         </tr>
     </tbody>
 </table>
