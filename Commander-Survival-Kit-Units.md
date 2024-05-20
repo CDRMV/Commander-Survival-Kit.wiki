@@ -66,7 +66,7 @@
     * – <a href="#aeon">Aeon</a>
     * – <a href="#cybran">Cybran</a>
 2. – <a href="#blueprint-merges">Blueprint merges</a>
-    * – <a href="#units">Units</a>
+
 </details>
 </brewwikitoc>
 </brewwikileadtext>
@@ -239,7 +239,6 @@ Version 1 contains the following units:
 
 ## Blueprint merges
 
-### Units
 <details>
 <summary>[Show] <code>xrl0302</code></summary>
 <p>
