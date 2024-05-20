@@ -198,28 +198,18 @@ Version 1 contains the following units:
     </tr>
     <tr>
         <td rowspan="3"><img src="icons/T3.png" title="T3" /></td>
-        <td><a href="URBCB0300"><img src="icons/units/unidentified_icon.png" title="Tech 3 Heavy Point Defense" width="64px" /></a></td>
-        <td><a href="CSKCL0300"><img src="icons/units/unidentified_icon.png" title="Tech 3 Armored Siege Walker" width="64px" /></a></td>
-        <td><a href="CSKCL0301"><img src="icons/units/unidentified_icon.png" title="Tech 3 Cyber Worm" width="64px" /></a></td>
-        <td><a href="CSKCL0302"><img src="icons/units/unidentified_icon.png" title="Tech 3 Combat Scout" width="64px" /></a></td>
-        <td><a href="CSKCL0303"><img src="icons/units/unidentified_icon.png" title="Tech 3 Armored Support Walker" width="64px" /></a></td>
-        <td><a href="CSKCL0304"><img src="icons/units/unidentified_icon.png" title="Tech 3 Heavy Sniper Tripod" width="64px" /></a></td>
-        <td><a href="CSKCL0305"><img src="icons/units/unidentified_icon.png" title="Tech 3 Sniper Tripod" width="64px" /></a></td>
+        <td><a href="URBCB0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Heavy Point Defense" width="64px" /></a></td>
+        <td><a href="CSKCL0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Armored Siege Walker" width="64px" /></a></td>
+        <td><a href="CSKCL0301"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Cyber Worm" width="64px" /></a></td>
+        <td><a href="CSKCL0302"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Combat Scout" width="64px" /></a></td>
+        <td><a href="CSKCL0303"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Armored Support Walker" width="64px" /></a></td>
+        <td><a href="CSKCL0304"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Heavy Sniper Tripod" width="64px" /></a></td>
+        <td><a href="CSKCL0305"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Sniper Tripod" width="64px" /></a></td>
     </tr>
     <tr>
-        <td><a href="CSKCL0306"><img src="icons/units/unidentified_icon.png" title="Tech 3 Mobile Missile Battery" width="64px" /></a></td>
-        <td><a href="CSKCL0307"><img src="icons/units/unidentified_icon.png" title="Tech 3 Advanced Mobile Bomb" width="64px" /></a></td>
-        <td><a href="CSKCA0300"><img src="icons/units/unidentified_icon.png" title="Tech 3 Advanced Gunship" width="64px" /></a></td>
-        <td><a href="URFSSP03XX"><img src="icons/units/unidentified_icon.png" title="Tech 3 Nanites" width="64px" /></a></td>
-        <td><a href="URFSSP04XX"><img src="icons/units/unidentified_icon.png" title="Tech 3 Nanites" width="64px" /></a></td>
-        <td><a href="URFSSP05XX"><img src="icons/units/unidentified_icon.png" title="Tech 3 Nanites" width="64px" /></a></td>
-        <td><a href="URFSSP06XX"><img src="icons/units/unidentified_icon.png" title="Tech 3 Nanites" width="64px" /></a></td>
-    </tr>
-    <tr>
-        <td><a href="URFSSP07XX"><img src="icons/units/unidentified_icon.png" title="Tech 3 Nanites" width="64px" /></a></td>
-        <td><a href="URFSSP08XX"><img src="icons/units/unidentified_icon.png" title="Tech 3 Nanites" width="64px" /></a></td>
-        <td><a href="URFSSP09XX"><img src="icons/units/unidentified_icon.png" title="Tech 3 Nanites" width="64px" /></a></td>
-        <td><a href="URFSSP10XX"><img src="icons/units/unidentified_icon.png" title="Tech 3 Nanites" width="64px" /></a></td>
+        <td><a href="CSKCL0306"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Mobile Missile Battery" width="64px" /></a></td>
+        <td><a href="CSKCL0307"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Advanced Mobile Bomb" width="64px" /></a></td>
+        <td><a href="CSKCA0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/wiki/icons/units/unidentified_icon.png" title="Tech 3 Advanced Gunship" width="64px" /></a></td>
     </tr>
     <tr>
         <td><img src="icons/T4.png" title="T4" /></td>
