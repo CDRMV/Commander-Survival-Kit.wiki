@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Mech Marine JP-X1 unit icon" /><img align="right" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/strategicicons/icon_bot1_directfire_rest.png" title="icon_bot1_directfire" />Mech Marine JP-X1<br />Tech 1 Light Jetpack Ambush Bot
+                <img align="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0101_icon.png" title="Mech Marine JP-X1 unit icon" /><img align="right" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/strategicicons/icon_bot1_directfire_rest.png" title="icon_bot1_directfire" />Mech Marine JP-X1<br />Tech 1 Light Jetpack Ambush Bot
             </th>
         </tr>
     </thead>
@@ -80,7 +80,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> 67.5<br /><img src="icons/mass.png" title="Mass" /> 28.35</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> 67.5<br /><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 28.35</td>
         </tr>
     </tbody>
 </table>
