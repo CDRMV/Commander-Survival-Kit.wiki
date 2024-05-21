@@ -80,7 +80,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> 720<br /><img src="icons/mass.png" title="Mass" /> 81</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> 720<br /><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 81</td>
         </tr>
     </tbody>
 </table>
