@@ -23,12 +23,12 @@
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
-            <td><img src="icons/T1.png" title="Tech 1" /> 1</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="Tech 1" /> 1</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Health:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 800</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> 800</td>
         </tr>
         <tr>
             <td align="right"><strong>Armour:</strong></td>
@@ -37,11 +37,11 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 600</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 600</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
-            <td><img src="icons/mass.png" title="Mass" /> 100</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 100</td>
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
@@ -80,7 +80,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 720<br /><img src="icons/mass.png" title="Mass" /> 81</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> 720<br /><img src="icons/mass.png" title="Mass" /> 81</td>
         </tr>
     </tbody>
 </table>
@@ -100,14 +100,14 @@ It is classified as a tech 1 light mobile maser cannon unit.
 ### Order capabilities
 The following orders can be issued to the unit:
 <table>
-<td><img float="left" src="icons/orders/move.png" title="Move" /></td>
-<td><img float="left" src="icons/orders/attack.png" title="Attack" /></td>
-<td><img float="left" src="icons/orders/patrol.png" title="Patrol" /></td>
-<td><img float="left" src="icons/orders/stop.png" title="Stop" /></td>
-<td><img float="left" src="icons/orders/guard.png" title="Assist" /></td>
-<td><img float="left" src="icons/orders/stand-ground.png" title="Fire State" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/move.png" title="Move" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/attack.png" title="Attack" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/patrol.png" title="Patrol" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/stop.png" title="Stop" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/guard.png" title="Assist" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/stand-ground.png" title="Fire State" /></td>
 <tr>
-<td><img float="left" src="icons/orders/load.png" title="Call Transport
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/load.png" title="Call Transport
 Load into or onto another unit" /></td>
 </table>
 
@@ -156,11 +156,11 @@ Load into or onto another unit" /></td>
 ### Veteran levels
 Note: Each veteran level buff replaces the previous by default; values are shown here as written.
 
-1. 2 kills gives: <img src="icons/health.png" title="Health" /> +80 (+1/s)
-2. 4 kills gives: <img src="icons/health.png" title="Health" /> +160 (+2/s)
-3. 6 kills gives: <img src="icons/health.png" title="Health" /> +240 (+3/s)
-4. 8 kills gives: <img src="icons/health.png" title="Health" /> +320 (+4/s)
-5. 10 kills gives: <img src="icons/health.png" title="Health" /> +400 (+5/s)
+1. 2 kills gives: <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> +80 (+1/s)
+2. 4 kills gives: <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> +160 (+2/s)
+3. 6 kills gives: <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> +240 (+3/s)
+4. 8 kills gives: <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> +320 (+4/s)
+5. 10 kills gives: <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> +400 (+5/s)
 
 <table align="center">
 <td width="1215px">Categories : 
