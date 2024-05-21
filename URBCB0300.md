@@ -23,7 +23,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
-            <td><img src="icons/T3.png" title="Tech 3" /> 3</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T3.png" title="Tech 3" /> 3</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -72,7 +72,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> 10800<br /><img src="icons/mass.png" title="Mass" /> 972</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> 10800<br /><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 972</td>
         </tr>
     </tbody>
 </table>
