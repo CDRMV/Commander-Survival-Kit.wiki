@@ -117,7 +117,7 @@ The following orders can be issued to the unit:
 <tr>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/shield.png" title="Shield Toggle
 Turn the selected units shields on/off" /></td>
-<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/production.png" title="error:Switch to Roll or Walk Mode no title" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/production.png" title="Switch to Roll or Walk Mode" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/load.png" title="Call Transport
 Load into or onto another unit" /></td>
 </table>
