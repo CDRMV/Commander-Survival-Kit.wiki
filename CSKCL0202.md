@@ -57,7 +57,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Maintenance cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 5/s</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 5/s</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -79,7 +79,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Transport class:</strong></td>
-            <td><img src="icons/attached.png" title="Attached" /> Medium</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/attached.png" title="Attached" /> Medium</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -88,7 +88,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 585<br /><img src="icons/mass.png" title="Mass" /> 162</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> 585<br /><img src="icons/mass.png" title="Mass" /> 162</td>
         </tr>
     </tbody>
 </table>
@@ -115,7 +115,7 @@ The following orders can be issued to the unit:
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/guard.png" title="Assist" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/stand-ground.png" title="Fire State" /></td>
 <tr>
-<td><img float="left" src="icons/orders/shield.png" title="Shield Toggle
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/shield.png" title="Shield Toggle
 Turn the selected units shields on/off" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/production.png" title="error:Switch to Roll or Walk Mode no title" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/load.png" title="Call Transport
