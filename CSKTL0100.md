@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0100_icon.png" title="MC-100 Beamer unit icon" /><img align="right" src="icons/strategicicons/icon_land1_directfire_rest.png" title="icon_land1_directfire" />MC-100 Beamer<br />Tech 1 Light Mobile Maser Cannon
+                <img align="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0100_icon.png" title="MC-100 Beamer unit icon" /><img align="right" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/strategicicons/icon_land1_directfire_rest.png" title="icon_land1_directfire" />MC-100 Beamer<br />Tech 1 Light Mobile Maser Cannon
             </th>
         </tr>
     </thead>
