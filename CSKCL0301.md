@@ -97,7 +97,6 @@ It is classified as a tech 3 cyber worm unit.
 ### Abilities
 Hover over abilities to see effect descriptions.
 
-* <span title="Can target and redirect tactical missile projectiles">Tactical Missile Deflection</span>
 * <span title="Has a death weapon">Volatile</span>
 
 ### Order capabilities
@@ -110,8 +109,7 @@ The following orders can be issued to the unit:
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/guard.png" title="Assist" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/stand-ground.png" title="Fire State" /></td>
 <tr>
-<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/dive.png" title="Weapon Toggle
-Toggle between air and ground weaponry" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/dive.png" title="Switch Surface/Underground Mode" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/intel-counter.png" title="Personal Cloak
 Turn the selected units cloaking on/off" /></td>
 </table>
