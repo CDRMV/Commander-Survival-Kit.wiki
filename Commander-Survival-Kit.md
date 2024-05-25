@@ -35,6 +35,7 @@
 <blockquote>A Sim Mod, which adds the Reinforcement and Fire Support Manager into the Game.</blockquote>
 
 <brewwikitoc>
+<br>
 ---------------------------------------------------------------  
 <br>
 
