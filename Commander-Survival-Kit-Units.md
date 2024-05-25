@@ -95,6 +95,7 @@ Version 1 contains the following units:
         <td><a href="CSKTS0110"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTS0110_icon.png" title="Tech 1 Dreadnought" width="64px" /></a></td>
     </tr>
 </table
+</td>
     </tr>
 </table>
 <table>
