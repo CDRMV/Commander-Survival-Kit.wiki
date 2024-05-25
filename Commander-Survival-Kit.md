@@ -50,8 +50,8 @@
     <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_fs_btn.png" height="120px" width="120px"/></td>
     </tr>
     <tr>
-    <td></td>
-    <td></td>
+    <td>Reinfocements Manager</td>
+    <td>Fire Support Manager</td>
     </tr>
 </table
 </td>
