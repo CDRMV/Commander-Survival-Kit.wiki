@@ -114,8 +114,8 @@
 <td>
 <table>
     <tr>
-    <td align="center"><a href="Seraphim Reinforcements Manager Database"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/seraphim_ref_btn.png" height="120px" width="120px"/></a></td>
-    <td align="center"><a href="Seraphim Reinforcments Manager Database"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/seraphim_fs_btn.png" height="120px" width="120px"/></a></td>
+    <td align="center"><a href="Seraphim Reinforcements Manager Database"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/sera_ref_btn.png" height="120px" width="120px"/></a></td>
+    <td align="center"><a href="Seraphim Reinforcments Manager Database"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/sera_fs_btn.png" height="120px" width="120px"/></a></td>
     </tr>
     <tr>
     <td>Reinforcements Manager</td>
