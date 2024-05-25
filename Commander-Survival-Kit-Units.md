@@ -86,6 +86,10 @@ Version 1 contains the following units:
 <table>
     <tr>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t1_banner_icon.png" title="T1"/></td>
+        <td>
+<table>
+    <tr>
+        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t1_banner_icon.png" title="T1"/></td>
         <td><a href="UEBTB0102"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0102_icon.png" title="Tech 1 Light Vehicle Bunker" width="64px" /></a></td>
         <td><a href="CSKTL0100"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0100_icon.png" title="Tech 1 Light Mobile Maser Cannon" width="64px" /></a></td>
         <td><a href="CSKTL0101"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0101_icon.png" title="Tech 1 Light Jetpack Ambush Bot" width="64px" /></a></td>
@@ -158,6 +162,10 @@ Version 1 contains the following units:
         <td><a href="CSKTA0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTA0401_icon.png" title="Experimental Gunship" width="64px" /></a></td>
     </tr>
 </table>
+    </td>
+    </tr>
+</table>
+
 
 ### Aeon
 <table>
