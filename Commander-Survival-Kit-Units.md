@@ -86,7 +86,7 @@
 <summary>Show UEF Units</summary>
 
 
-<br>Version 1 contains the following UEF units:
+<br>Version 1 contains the following new UEF units:
 <table>
 <tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t1_banner_icon.png" title="T1" width="280px"/></td></tr>
 <tr>
@@ -203,10 +203,10 @@
 ---------------------------------------------------------------  
 <br>
 
-<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_banner_icon.png" title="UEF" width="360px"/>
+<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_banner_icon.png" title="Aeon" width="360px"/>
 <details>
 <summary>Show Aeon Units</summary>
-<br>Version 1 contains the following Aeon units:
+<br>Version 1 contains the following new Aeon units:
 <table>
 <tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t1_banner_icon.png" title="T1" width="280px"/></td></tr>
 <tr>
@@ -276,14 +276,29 @@
 ---------------------------------------------------------------  
 <br>
 
-### Cybran
+<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_banner_icon.png" title="Cybran" width="360px"/>
+<details>
+<summary>Show Cybran Units</summary>
+<br>Version 1 contains the following new Cybran units:
+<table>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_t1_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr>
+<td>
 <table>
     <tr>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="T1" /></td>
         <td><a href="URBCB0102"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0102_icon.png" title="Tech 1 Light Vehicle Bunker" width="64px" /></a></td>
     </tr>
+</table>
+</td>
+    </tr>
+</table>
+
+<table>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_t2_banner_icon.png" title="T2" width="280px"/></td></tr>
+<tr>
+<td>
+<table>
     <tr>
-        <td rowspan="2"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T2.png" title="T2" /></td>
         <td><a href="URBCB0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0201_icon.png" title="Tech 2 Laser Fence" width="64px" /></a></td>
         <td><a href="CSKCL0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0201_icon.png" title="Tech 2 Shredder Drone" width="64px" /></a></td>
         <td><a href="CSKCL0202"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0202_icon.png" title="Tech 2 Assault Bot" width="64px" /></a></td>
@@ -293,8 +308,17 @@
     <tr>
         <td><a href="CSKCS0220"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCS0220_icon.png" title="Tech 2 Mobile Naval Weapon Platform" width="64px" /></a></td>
     </tr>
+</table>
+</td>
+    </tr>
+</table>
+
+<table>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_t3_banner_icon.png" title="T3" width="280px"/></td></tr>
+<tr>
+<td>
+<table>
     <tr>
-        <td rowspan="3"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T3.png" title="T3" /></td>
         <td><a href="URBCB0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0300_icon.png" title="Tech 3 Heavy Point Defense" width="64px" /></a></td>
         <td><a href="CSKCL0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0300_icon.png" title="Tech 3 Armored Siege Walker" width="64px" /></a></td>
         <td><a href="CSKCL0301"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0301_icon.png" title="Tech 3 Cyber Worm" width="64px" /></a></td>
@@ -309,8 +333,16 @@
         <td><a href="CSKCA0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCA0300_icon.png" title="Tech 3 Advanced Gunship"
  width="64px" /></a></td>
     </tr>
-    <tr>
+</table>
+</td>
     </tr>
+</table>
+
+<table>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_t4_banner_icon.png" title="T3" width="280px"/></td></tr>
+<tr>
+<td>
+<table>
     <tr>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T4.png" title="T4" /></td>
         <td><a href="URBCB0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0400_icon.png" title="Experimental Magnet Defense" width="64px" /></a></td>
@@ -320,6 +352,9 @@
         <td><a href="CSKCL0402"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0402_icon.png" title="Experimental Cyber Worm" width="64px" /></a></td>
         <td><a href="CSKCL0403"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0403_icon.png" title="Experimental Attack Cyborg" width="64px" /></a></td>
         <td><a href="CSKCL0405"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0405_icon.png" title="Experimental Support Cyborg" width="64px" /></a></td>
+    </tr>
+</table>
+</td>
     </tr>
 </table>
 
