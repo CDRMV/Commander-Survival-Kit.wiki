@@ -35,9 +35,6 @@
 <blockquote>A Sim Mod, which adds the Reinforcement and Fire Support Manager into the Game.</blockquote>
 
 <brewwikitoc>
-<br>
----------------------------------------------------------------  
-<br>
 
 <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_banner_icon.png" title="United Earth Federation (UEF)" width="360px"/>
 <details>
