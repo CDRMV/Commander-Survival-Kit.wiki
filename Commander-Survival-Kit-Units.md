@@ -344,7 +344,6 @@
 <td>
 <table>
     <tr>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T4.png" title="T4" /></td>
         <td><a href="URBCB0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0400_icon.png" title="Experimental Magnet Defense" width="64px" /></a></td>
         <td><a href="URBCB0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0401_icon.png" title="Experimental Point Defense" width="64px" /></a></td>
         <td><a href="CSKCL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0400_icon.png" title="Experimental Defense Walker" width="64px" /></a></td>
@@ -358,6 +357,9 @@
     </tr>
 </table>
 
+---------------------------------------------------------------  
+<br>
+---------------------------------------------------------------  
 
 </brewwikimodunits>
 
