@@ -84,7 +84,8 @@ Version 1 contains the following units:
 
 ### UEF
 <table>
-    <tr img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t1_banner_icon.png" title="T1"/>
+    <tr img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t1_banner_icon.png" title="T1"/></tr>
+<tr>
         <td>
 <table>
     <tr>
