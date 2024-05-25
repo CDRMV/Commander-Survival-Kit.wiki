@@ -98,9 +98,13 @@ Version 1 contains the following units:
 </td>
     </tr>
 </table>
+
+<table>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t2_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr>
+<td>
 <table>
     <tr>
-        <td rowspan="2"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T2.png" title="T2"/></td>
         <td><a href="UEBTB0203"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0203_icon.png" title="Tech 2 Multi Defense Turret" width="64px" /></a></td>
         <td><a href="UEBTB0200"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0200_icon.png" title="Tech 2 Lightning Cannon" width="64px" /></a></td>
         <td><a href="UEBTB0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0201_icon.png" title="Tech 2 Flamethrower" width="64px" /></a></td>
@@ -117,6 +121,11 @@ Version 1 contains the following units:
         <td><a href="CSKTL0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0201_icon.png" title="Tech 2 Medium Mobile Maser Cannon" width="64px" /></a></td>
         <td><a href="CSKTL0202"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0202_icon.png" title="Tech 2 Dual Maser Attack Tank" width="64px" /></a></td>
     </tr>
+</table
+</td>
+    </tr>
+</table>
+<table>
     <tr>
         <td rowspan="4"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T3.png" title="T3"/></td>
         <td><a href="UEBTB0303"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0303_icon.png" title="Tech 3 Advanced Multi Defense Turret" width="64px" /></a></td>
