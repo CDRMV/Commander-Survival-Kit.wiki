@@ -46,8 +46,8 @@
 <td>
 <table>
     <tr>
-    <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_ref_btn.png" align="center" height="120px" width="120px"/></td>
-    <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_fs_btn.png" align="center" height="120px" width="120px"/></td>
+    <td align="center"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_ref_btn.png" height="120px" width="120px"/></td>
+    <td align="center"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_fs_btn.png" height="120px" width="120px"/></td>
     </tr>
     <tr>
     <td>Reinfocements Manager</td>
