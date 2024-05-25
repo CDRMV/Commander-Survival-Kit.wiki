@@ -84,9 +84,9 @@ Version 1 contains the following units:
 
 ### UEF
 <table>
-    <tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t1_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t1_banner_icon.png" title="T1" width="280px"/></td></tr>
 <tr>
-        <td>
+<td>
 <table>
     <tr>
         <td><a href="UEBTB0102"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0102_icon.png" title="Tech 1 Light Vehicle Bunker" width="64px" /></a></td>
@@ -94,6 +94,9 @@ Version 1 contains the following units:
         <td><a href="CSKTL0101"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0101_icon.png" title="Tech 1 Light Jetpack Ambush Bot" width="64px" /></a></td>
         <td><a href="CSKTS0110"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTS0110_icon.png" title="Tech 1 Dreadnought" width="64px" /></a></td>
     </tr>
+    </tr>
+</table>
+<table>
     <tr>
         <td rowspan="2"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T2.png" title="T2"/></td>
         <td><a href="UEBTB0203"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0203_icon.png" title="Tech 2 Multi Defense Turret" width="64px" /></a></td>
