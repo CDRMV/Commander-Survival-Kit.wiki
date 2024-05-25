@@ -229,8 +229,8 @@
         <td><a href="CSKAA0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAA0201_icon.png" title="Tech 2 Flying Saucer" width="64px" /></a></td>
         <td><a href="UABAB0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UABAB0201_icon.png" title="Tech 2 Laser Fence" width="64px" /></a></td>
     </tr>
-</table
 </td>
+</table
     </tr>
 </table>
 
@@ -247,8 +247,8 @@
         <td><a href="CSKAL0305"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0305_icon.png" title="Tech 3 Hover Beam Tank" width="64px" /></a></td>
         <td><a href="CSKAL0304"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0304_icon.png" title="Tech 3 Ambush Droid" width="64px" /></a></td>
     </tr>
-</table
 </td>
+</table
     </tr>
 </table>
 
@@ -262,8 +262,8 @@
         <td><a href="CSKAL0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0401_icon.png" title="Experimental Assembly Walker" width="64px" /></a></td>
         <td><a href="CSKAL0402"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0402_icon.png" title="Experimental Assault Tripod" width="64px" /></a></td>
     </tr>
-</table
 </td>
+</table
     </tr>
 </table>
 </details>
