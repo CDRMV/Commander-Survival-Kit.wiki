@@ -46,8 +46,8 @@
 <td>
 <table>
     <tr>
-    <td align="center"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_ref_btn.png" height="120px" width="120px"/></td>
-    <td align="center"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_fs_btn.png" height="120px" width="120px"/></td>
+    <td align="center"><a href="UEF Reinforcments Manager Database"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_ref_btn.png" height="120px" width="120px"/></a></td>
+    <td align="center"><a href="UEF Reinforcments Manager Database"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_fs_btn.png" height="120px" width="120px"/></a></td>
     </tr>
     <tr>
     <td>Reinfocements Manager</td>
