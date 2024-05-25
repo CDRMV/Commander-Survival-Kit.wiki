@@ -23,7 +23,7 @@ Tech 2 Shield Fence
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
-            <td><img src="icons/T2.png" title="Tech 2" /> 2</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T2.png" title="Tech 2" /> 2</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
