@@ -202,7 +202,11 @@
 
 ---------------------------------------------------------------  
 <br>
-### Aeon
+
+<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_banner_icon.png" title="UEF" width="280px"/>
+<details>
+<summary>Show Aeon Units</summary>
+
 <table>
     <tr>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="T1" /></td>
@@ -233,6 +237,10 @@
         <td><a href="CSKAL0402"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0402_icon.png" title="Experimental Assault Tripod" width="64px" /></a></td>
     </tr>
 </table>
+</details>
+
+---------------------------------------------------------------  
+<br>
 
 ### Cybran
 <table>
