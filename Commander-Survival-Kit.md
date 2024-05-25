@@ -46,7 +46,7 @@
 <td>
 <table>
     <tr>
-    <td></td>
+    <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_ref_btn.png" heigth="360px" width="360px"/></td>
     <td></td>
     </tr>
     <tr>
