@@ -81,7 +81,7 @@
 
 ## Unit Databases
 
-<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_banner_icon.png" title="UEF" width="280px"/>
+<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_banner_icon.png" title="UEF" width="360px"/>
 <details>
 <summary>Show UEF Units</summary>
 
@@ -203,15 +203,24 @@
 ---------------------------------------------------------------  
 <br>
 
-<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_banner_icon.png" title="UEF" width="280px"/>
+<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_banner_icon.png" title="UEF" width="360px"/>
 <details>
 <summary>Show Aeon Units</summary>
 
+<table>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t1_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr>
+<td>
 <table>
     <tr>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="T1" /></td>
         <td><a href="CSKAA0100"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAA0100_icon.png" title="Tech 1 Flying Saucer" width="64px" /></a></td>
     </tr>
+</table
+</td>
+    </tr>
+</table>
+<table>
     <tr>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T2.png" title="T2" /></td>
         <td><a href="CSKAA0200"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAA0200_icon.png" title="Tech 2 Bomber" width="64px" /></a></td>
