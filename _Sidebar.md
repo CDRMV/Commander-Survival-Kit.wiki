@@ -1,5 +1,21 @@
 <details markdown="1">
-<summary>[Show] <a href="Commander Survival Kit">Commander Survival Kit</a></summary>
+<summary>[Show] <a href="Commander Survival Kit Units">Commander Survival Kit Units</a></summary>
+<p>
+<table>
+<tr>
+<td width="269px">
+
+<details>
+<summary>UEF</summary>
+</details>
+<details>
+<summary>Aeon</summary>
+</details>
+<details>
+<summary>Cybran</summary>
+</details>
+</details>
+<details markdown="2">
 <summary>[Show] <a href="Commander Survival Kit Units">Commander Survival Kit Units</a></summary>
 <p>
 <table>
