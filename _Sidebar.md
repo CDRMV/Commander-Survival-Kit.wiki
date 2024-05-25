@@ -1,4 +1,5 @@
 <details markdown="1">
+<summary>[Show] <a href="Commander Survival Kit">Commander Survival Kit</a></summary>
 <summary>[Show] <a href="Commander Survival Kit Units">Commander Survival Kit Units</a></summary>
 <p>
 <table>
