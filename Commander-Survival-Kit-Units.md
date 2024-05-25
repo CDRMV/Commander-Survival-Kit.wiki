@@ -86,8 +86,6 @@
 <summary>Show</summary>
 
 <br>Version 1 contains the following UEF units:
-
-### UEF
 <table>
 <tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t1_banner_icon.png" title="T1" width="280px"/></td></tr>
 <tr>
