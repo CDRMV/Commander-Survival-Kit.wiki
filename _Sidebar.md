@@ -15,6 +15,8 @@
 <summary>Cybran</summary>
 </details>
 </details>
+</tr>
+</table>
 <details markdown="2">
 <summary>[Show] <a href="Commander Survival Kit Units">Commander Survival Kit Units</a></summary>
 <p>
