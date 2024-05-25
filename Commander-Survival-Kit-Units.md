@@ -79,9 +79,11 @@
 
 ## History
 
+## Unit Databases
+
 <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_banner_icon.png" title="UEF" width="280px"/>
 <details>
-<summary>Unit Database</summary>
+<summary>Show</summary>
 
 <br>Version 1 contains the following UEF units:
 
