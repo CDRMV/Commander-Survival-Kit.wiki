@@ -36,15 +36,66 @@
 
 <brewwikitoc>
 
+<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_banner_icon.png" title="United Earth Federation (UEF)" width="360px"/>
 <details>
-<summary>Contents</summary>
+<summary>UEF Managers</summary>
 
-1. – <a href="#units">Units</a>
-    * – <a href="#uef">UEF</a>
-    * – <a href="#aeon">Aeon</a>
-    * – <a href="#cybran">Cybran</a>
-    * – <a href="#seraphim">Seraphim</a>
+
+<table>
+<tr>
+<td>
+<table>
+    <tr>
+    <td></td>
+    </tr>
+</table
+</td>
+    </tr>
+</table>
 </details>
+
+---------------------------------------------------------------  
+<br>
+
+<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_banner_icon.png" title="Aeon Illuminate" width="360px"/>
+<details>
+<summary>Aeon Managers</summary>
+
+
+<table>
+<tr>
+<td>
+<table>
+    <tr>
+    <td></td>
+    </tr>
+</table
+</td>
+    </tr>
+</table>
+</details>
+
+---------------------------------------------------------------  
+<br>
+
+<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_banner_icon.png" title="Cybran Nation" width="360px"/>
+<details>
+<summary>Cybran Managers</summary>
+
+
+<table>
+<tr>
+<td>
+<table>
+    <tr>
+    <td></td>
+    </tr>
+</table
+</td>
+    </tr>
+</table>
+</details>
+
 </brewwikitoc>
 </brewwikileadtext>
 
