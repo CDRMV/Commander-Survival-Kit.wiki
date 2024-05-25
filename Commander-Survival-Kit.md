@@ -37,8 +37,6 @@
 <brewwikitoc>
 
 <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_banner_icon.png" title="United Earth Federation (UEF)" width="360px"/>
-<details>
-<summary>UEF Managers</summary>
 
 
 <table>
@@ -57,14 +55,11 @@
 </td>
     </tr>
 </table>
-</details>
 
 ---------------------------------------------------------------  
 <br>
 
 <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_banner_icon.png" title="Aeon Illuminate" width="360px"/>
-<details>
-<summary>Aeon Managers</summary>
 
 
 <table>
@@ -83,14 +78,12 @@
 </td>
     </tr>
 </table>
-</details>
+
 
 ---------------------------------------------------------------  
 <br>
 
 <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_banner_icon.png" title="Cybran Nation" width="360px"/>
-<details>
-<summary>Cybran Managers</summary>
 
 
 <table>
@@ -109,7 +102,7 @@
 </td>
     </tr>
 </table>
-</details>
+
 
 </brewwikitoc>
 </brewwikileadtext>
