@@ -58,7 +58,7 @@
 <brewwikileadtext>
 
 ***Commander Survival Kit Units*** is a mod by CDRMV. Its mod menu description is:
-<blockquote>The official Unit Pack of the Commander Survival Kit Project. This Mod includes the new Units only.</blockquote>
+<blockquote>The official Unit Pack of the Commander Survival Kit Project.</blockquote>
 
 <brewwikitoc>
 
