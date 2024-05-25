@@ -31,7 +31,7 @@
 </brewwikimodinfobox>
 <brewwikileadtext>
 
-***Commander Survival Kit*** is a mod by CDRMV. Its mod menu description is:
+***Commander Survival Kit*** is a mod by CDRMV. <br>Its mod menu description is:
 <blockquote>A Sim Mod, which adds the Reinforcement and Fire Support Manager into the Game.</blockquote>
 
 <brewwikitoc>
