@@ -125,9 +125,13 @@ Version 1 contains the following units:
 </td>
     </tr>
 </table>
+
+<table>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t3_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr>
+<td>
 <table>
     <tr>
-        <td rowspan="4"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T3.png" title="T3"/></td>
         <td><a href="UEBTB0303"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0303_icon.png" title="Tech 3 Advanced Multi Defense Turret" width="64px" /></a></td>
         <td><a href="UEBTB0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0300_icon.png" title="Tech 3 Advanced Lightning Cannon" width="64px" /></a></td>
         <td><a href="UEBTB0302"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0302_icon.png" title="Tech 3 Seismic Defense" width="64px" /></a></td>
@@ -166,6 +170,11 @@ Version 1 contains the following units:
         <td><a href="CSKTS0303"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTS0303_icon.png" title="Tech 3 Amphibious Assault Ship" width="64px" /></a></td>
         <td><a href="CSKTL0317"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0317_icon.png" title="Tech 3 Mobile Medium Maser Cannon" width="64px" /></a></td>
     </tr>
+</table
+</td>
+    </tr>
+</table>
+<table>
     <tr>
         <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T4.png" title="T4"/></td>
         <td><a href="UEBTB0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0400_icon.png" title="Experimental Lightning Cannon" width="64px" /></a></td>
