@@ -206,29 +206,38 @@
 <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_banner_icon.png" title="UEF" width="360px"/>
 <details>
 <summary>Show Aeon Units</summary>
-
+<br>Version 1 contains the following Aeon units:
 <table>
 <tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t1_banner_icon.png" title="T1" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
     <tr>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T1.png" title="T1" /></td>
         <td><a href="CSKAA0100"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAA0100_icon.png" title="Tech 1 Flying Saucer" width="64px" /></a></td>
     </tr>
 </table
 </td>
     </tr>
 </table>
+
 <table>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t2_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr>
+<td>
     <tr>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T2.png" title="T2" /></td>
         <td><a href="CSKAA0200"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAA0200_icon.png" title="Tech 2 Bomber" width="64px" /></a></td>
         <td><a href="CSKAA0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAA0201_icon.png" title="Tech 2 Flying Saucer" width="64px" /></a></td>
         <td><a href="UABAB0201"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UABAB0201_icon.png" title="Tech 2 Laser Fence" width="64px" /></a></td>
     </tr>
-    <tr>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T3.png" title="T3" /></td>
+</table
+</td>
+    </tr>
+</table>
+
+<table>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t3_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr>
+<td>
         <td><a href="CSKAA0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAA0300_icon.png" title="Tech 3 Flying Saucer" width="64px" /></a></td>
         <td><a href="UABAB0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UABAB0300_icon.png" title="Tech 3 Beam Defense" width="64px" /></a></td>
         <td><a href="CSKAL0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0300_icon.png" title="Tech 3 Siege Tripod" width="64px" /></a></td>
@@ -238,12 +247,23 @@
         <td><a href="CSKAL0305"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0305_icon.png" title="Tech 3 Hover Beam Tank" width="64px" /></a></td>
         <td><a href="CSKAL0304"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0304_icon.png" title="Tech 3 Ambush Droid" width="64px" /></a></td>
     </tr>
-    <tr>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T4.png" title="T4" /></td>
+</table
+</td>
+    </tr>
+</table>
+
+
+<table>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t4_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr>
+<td>
         <td><a href="CSKAL0404"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0404_icon.png" title="Experimental Quadruped Fortress" width="64px" /></a></td>
         <td><a href="CSKAL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0400_icon.png" title="Experimental Habitat Walker" width="64px" /></a></td>
         <td><a href="CSKAL0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0401_icon.png" title="Experimental Assembly Walker" width="64px" /></a></td>
         <td><a href="CSKAL0402"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0402_icon.png" title="Experimental Assault Tripod" width="64px" /></a></td>
+    </tr>
+</table
+</td>
     </tr>
 </table>
 </details>
