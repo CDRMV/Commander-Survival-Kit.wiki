@@ -81,9 +81,9 @@
 
 <blockquote>
 After the Successful Release of the Commander Survival Kit SIM Mod. <br>
-I have decide to create the official Standalone Unit Pack for this Project. 
-The Main Goal of this Unit pack is to introduce new interesting Units and Features into the Game.
-So Commmander Survival Kit Units (short CSK Units) was born. 
+I have decide to create the official Standalone Unit Pack for this Project.<br>
+The Main Goal of this Unit pack is to introduce new interesting Units and Features into the Game.<br>
+So Commmander Survival Kit Units (short CSK Units) was born.<br> 
 
 </blockquote>
 
