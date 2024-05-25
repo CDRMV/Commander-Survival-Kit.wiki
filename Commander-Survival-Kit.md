@@ -72,7 +72,12 @@
 <td>
 <table>
     <tr>
-    <td></td>
+    <td align="center"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_ref_btn.png" height="120px" width="120px"/></td>
+    <td align="center"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_fs_btn.png" height="120px" width="120px"/></td>
+    </tr>
+    <tr>
+    <td>Reinfocements Manager</td>
+    <td>Fire Support Manager</td>
     </tr>
 </table
 </td>
@@ -93,7 +98,12 @@
 <td>
 <table>
     <tr>
-    <td></td>
+    <td align="center"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_ref_btn.png" height="120px" width="120px"/></td>
+    <td align="center"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_fs_btn.png" height="120px" width="120px"/></td>
+    </tr>
+    <tr>
+    <td>Reinfocements Manager</td>
+    <td>Fire Support Manager</td>
     </tr>
 </table
 </td>
