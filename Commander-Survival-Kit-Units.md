@@ -81,14 +81,14 @@
 
 ## Unit Databases
 
-<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_banner_icon.png" title="UEF" width="360px"/>
+<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_banner_icon.png" title="United Earth Federation (UEF)" width="360px"/>
 <details>
 <summary>Show UEF Units</summary>
 
 
 <br>Version 1 contains the following new UEF units:
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t1_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t1_banner_icon.png" title="Tech 1" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -104,7 +104,7 @@
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t2_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t2_banner_icon.png" title="Tech 2" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -131,7 +131,7 @@
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t3_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t3_banner_icon.png" title="Tech 3" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -180,7 +180,7 @@
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t4_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t4_banner_icon.png" title="Experimental" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -203,12 +203,12 @@
 ---------------------------------------------------------------  
 <br>
 
-<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_banner_icon.png" title="Aeon" width="360px"/>
+<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_banner_icon.png" title="Aeon Illuminate" width="360px"/>
 <details>
 <summary>Show Aeon Units</summary>
 <br>Version 1 contains the following new Aeon units:
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t1_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t1_banner_icon.png" title="Tech 1" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -221,7 +221,7 @@
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t2_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t2_banner_icon.png" title="Tech 2" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -236,7 +236,7 @@
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t3_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t3_banner_icon.png" title="Tech 3" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -257,7 +257,7 @@
 
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t4_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/aeon_t4_banner_icon.png" title="Experimental" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -276,12 +276,12 @@
 ---------------------------------------------------------------  
 <br>
 
-<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_banner_icon.png" title="Cybran" width="360px"/>
+<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_banner_icon.png" title="Cybran Nation" width="360px"/>
 <details>
 <summary>Show Cybran Units</summary>
 <br>Version 1 contains the following new Cybran units:
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_t1_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_t1_banner_icon.png" title="Tech 1" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -294,7 +294,7 @@
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_t2_banner_icon.png" title="T2" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_t2_banner_icon.png" title="Tech 2" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -314,7 +314,7 @@
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_t3_banner_icon.png" title="T3" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_t3_banner_icon.png" title="Tech 3" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
@@ -339,7 +339,7 @@
 </table>
 
 <table>
-<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_t4_banner_icon.png" title="T3" width="280px"/></td></tr>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_t4_banner_icon.png" title="Experimental" width="280px"/></td></tr>
 <tr>
 <td>
 <table>
