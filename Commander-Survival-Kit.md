@@ -103,6 +103,29 @@
     </tr>
 </table>
 
+---------------------------------------------------------------  
+<br>
+
+<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/seraphim_banner_icon.png" title="Seraphim" width="360px"/>
+
+
+<table>
+<tr>
+<td>
+<table>
+    <tr>
+    <td align="center"><a href="Seraphim Reinforcements Manager Database"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/seraphim_ref_btn.png" height="120px" width="120px"/></a></td>
+    <td align="center"><a href="Seraphim Reinforcments Manager Database"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/seraphim_fs_btn.png" height="120px" width="120px"/></a></td>
+    </tr>
+    <tr>
+    <td>Reinforcements Manager</td>
+    <td>Fire Support Manager</td>
+    </tr>
+</table
+</td>
+    </tr>
+</table>
+
 
 </brewwikitoc>
 </brewwikileadtext>
