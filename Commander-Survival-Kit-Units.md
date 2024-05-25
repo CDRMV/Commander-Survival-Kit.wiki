@@ -174,14 +174,21 @@ Version 1 contains the following units:
 </td>
     </tr>
 </table>
+
+<table>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/uef_t4_banner_icon.png" title="T1" width="280px"/></td></tr>
+<tr>
+<td>
 <table>
     <tr>
-        <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T4.png" title="T4"/></td>
         <td><a href="UEBTB0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/UEBTB0400_icon.png" title="Experimental Lightning Cannon" width="64px" /></a></td>
         <td><a href="CSKTL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0400_icon.png" title="Experimental Assault Mech" width="64px" /></a></td>
         <td><a href="CSKTS0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTS0400_icon.png" title="Experimental Battlecruiser" width="64px" /></a></td>
         <td><a href="CSKTA0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTA0400_icon.png" title="Experimental Bomber" width="64px" /></a></td>
         <td><a href="CSKTA0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTA0401_icon.png" title="Experimental Gunship" width="64px" /></a></td>
+    </tr>
+</table
+</td>
     </tr>
 </table>
     </td>
