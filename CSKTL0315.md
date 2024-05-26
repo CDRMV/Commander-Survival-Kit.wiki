@@ -100,7 +100,7 @@ The following orders can be issued to the unit:
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/stand-ground.png" title="Fire State" /></td>
 <tr>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/toggle-weapon.png" title="Weapon Toggle
-Toggle between air and ground weaponry" /></td>
+Toggle between Ionized Plasma Cannons and Gauss Cannons" /></td>
 </table>
 
 ### Weapons
