@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="M15-A Sky Preventer unit icon" /><img align="right" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/strategicicons/icon_land3_antiair_rest.png" title="icon_land3_antiair" />M15-A Sky Preventer<br />Tech 3 Mobile AA Flak Artillery
+                <img align="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0319_icon.png" title="M15-A Sky Preventer unit icon" /><img align="right" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/strategicicons/icon_land3_antiair_rest.png" title="icon_land3_antiair" />M15-A Sky Preventer<br />Tech 3 Mobile AA Flak Artillery
             </th>
         </tr>
     </thead>
