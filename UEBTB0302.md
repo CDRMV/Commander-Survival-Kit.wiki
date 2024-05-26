@@ -112,7 +112,7 @@ The following orders can be issued to the unit:
 
 ### Weapons
 <details>
-<summary>Walker Arrival</summary>
+<summary>Underghround Earthquake</summary>
 <p>
     <table>
         <tr>
@@ -131,7 +131,7 @@ The following orders can be issued to the unit:
 </p>
 </details>
 <details>
-<summary>Walker Arrival</summary>
+<summary>Surface Earthquake</summary>
 <p>
     <table>
         <tr>
