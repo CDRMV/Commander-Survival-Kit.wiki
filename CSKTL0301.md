@@ -123,7 +123,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -150,7 +150,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -177,7 +177,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -204,7 +204,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -231,7 +231,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -258,7 +258,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -285,7 +285,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -312,7 +312,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -341,7 +341,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -368,7 +368,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -395,7 +395,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -422,7 +422,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -449,7 +449,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -476,7 +476,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -505,7 +505,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -532,7 +532,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -559,7 +559,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -586,7 +586,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -613,7 +613,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
@@ -640,7 +640,7 @@ The following orders can be issued to the unit:
     <table>
         <tr>
             <td align="right"><strong>Description:</strong></td>
-            <td>error:description</td>
+            <td>None</td>
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
