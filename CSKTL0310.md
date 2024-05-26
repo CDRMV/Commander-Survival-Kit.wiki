@@ -96,7 +96,7 @@ It is classified as a tech 3 heavy battle tank unit.
 ### Order capabilities
 The following orders can be issued to the unit:
 <table>
-<td><img float="left" src="icons/orders/move.png" title="Move" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/move.png" title="Move" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/attack.png" title="Attack" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/patrol.png" title="Patrol" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/stop.png" title="Stop" /></td>
