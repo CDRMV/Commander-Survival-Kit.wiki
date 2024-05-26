@@ -113,7 +113,7 @@ Load into or onto another unit" /></td>
 
 ### Weapons
 <details>
-<summary>Dual-Barreled Hiro Plasma Cannon</summary>
+<summary>Light Maser Beam Cannon</summary>
 <p>
     <table>
         <tr>
