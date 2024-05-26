@@ -94,7 +94,7 @@ It is classified as a tech 3 seismic defense unit.
 ### Abilities
 Hover over abilities to see effect descriptions.
 
-* <span title="Generates EarthQuakes">Generates EarthQuakes</span>
+* <span title="Generates Earthquakes">Generates Earthquakes</span>
 * <span title="Anti Underground Unit">Anti Underground Unit</span>
 
 ### Adjacency
@@ -112,7 +112,7 @@ The following orders can be issued to the unit:
 
 ### Weapons
 <details>
-<summary>Underground Earthquake</summary>
+<summary>Underground earthquake</summary>
 <p>
     <table>
         <tr>
@@ -131,7 +131,7 @@ The following orders can be issued to the unit:
 </p>
 </details>
 <details>
-<summary>Surface Earthquake</summary>
+<summary>Surface earthquake</summary>
 <p>
     <table>
         <tr>
