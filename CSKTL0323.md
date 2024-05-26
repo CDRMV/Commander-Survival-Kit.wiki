@@ -102,7 +102,7 @@ The following orders can be issued to the unit:
 
 ### Weapons
 <details>
-<summary>Gauss Cannon</summary>
+<summary>High Explosive Tactical Nuclear Cannon</summary>
 <p>
     <table>
         <tr>
