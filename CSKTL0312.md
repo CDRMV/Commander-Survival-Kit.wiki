@@ -123,7 +123,7 @@ Load into or onto another unit" /></td>
 
 ### Weapons
 <details>
-<summary>Gauss Cannon</summary>
+<summary>Hellfire Missile</summary>
 <p>
     <table>
         <tr>
