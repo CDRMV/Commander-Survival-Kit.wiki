@@ -109,7 +109,7 @@ Load into or onto another unit" /></td>
 
 ### Weapons
 <details>
-<summary>Dual-Barreled Hiro Plasma Cannon</summary>
+<summary>Advanced Maser Cannon</summary>
 <p>
     <table>
         <tr>
