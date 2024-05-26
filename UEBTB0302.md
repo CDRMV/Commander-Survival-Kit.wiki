@@ -94,8 +94,8 @@ It is classified as a tech 3 seismic defense unit.
 ### Abilities
 Hover over abilities to see effect descriptions.
 
-* <span title="Generates EarthQuakes</span>
-* <span title="Anti Underground Unit</span>
+* <span title="Generates EarthQuakes"</span>
+* <span title="Anti Underground Unit"</span>
 
 ### Adjacency
 This unit counts as `SIZE4` for adjacency effects from other structures. This theoretically means that it can be surrounded by exactly 4 structures the size of a standard tech 1 power generator, however it is actually larger; meaning it receives 300.0% better buffs than would normally be afforded it. 
