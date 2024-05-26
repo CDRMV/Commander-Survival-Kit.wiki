@@ -115,7 +115,7 @@ The following orders can be issued to the unit:
 <tr>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/silo-build-tactical.png" title="Build Missile
 Right-click to toggle Auto-Build" /></td>
-<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/toggle-weapon-direct.png" title="error:Switch from Unguided to Guided Missiles and Backwards no title" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/toggle-weapon-direct.png" title="Switch from Unguided to Guided Missiles and Backwards" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/load.png" title="Call Transport
 Load into or onto another unit" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/launch-tactical.png" title="Launch Missile" /></td>
