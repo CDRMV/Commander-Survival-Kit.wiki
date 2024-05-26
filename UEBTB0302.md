@@ -112,7 +112,7 @@ The following orders can be issued to the unit:
 
 ### Weapons
 <details>
-<summary>Underghround Earthquake</summary>
+<summary>Underground Earthquake</summary>
 <p>
     <table>
         <tr>
