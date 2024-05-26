@@ -262,15 +262,15 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 10</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 10</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
-            <td><img src="icons/mass.png" title="Mass" /> 5</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 5</td>
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td><img src="icons/time.png" title="Time" /> error:time seconds</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/time.png" title="Time" /> error:time seconds</td>
         </tr>
         <tr>
             <td align="right"><strong>Prerequisite:</strong></td>
@@ -289,15 +289,15 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 10</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 10</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
-            <td><img src="icons/mass.png" title="Mass" /> 5</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 5</td>
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td><img src="icons/time.png" title="Time" /> error:time seconds</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/time.png" title="Time" /> error:time seconds</td>
         </tr>
         <tr>
             <td align="right"><strong>Prerequisite:</strong></td>
@@ -316,15 +316,15 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 10</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 10</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
-            <td><img src="icons/mass.png" title="Mass" /> 5</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 5</td>
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td><img src="icons/time.png" title="Time" /> error:time seconds</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/time.png" title="Time" /> error:time seconds</td>
         </tr>
         <tr>
             <td align="right"><strong>Prerequisite:</strong></td>
@@ -345,15 +345,15 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 10</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 10</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
-            <td><img src="icons/mass.png" title="Mass" /> 5</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 5</td>
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td><img src="icons/time.png" title="Time" /> error:time seconds</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/time.png" title="Time" /> error:time seconds</td>
         </tr>
         <tr>
             <td align="right"><strong>Prerequisite:</strong></td>
@@ -372,15 +372,15 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 10</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 10</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
-            <td><img src="icons/mass.png" title="Mass" /> 5</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 5</td>
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td><img src="icons/time.png" title="Time" /> error:time seconds</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/time.png" title="Time" /> error:time seconds</td>
         </tr>
         <tr>
             <td align="right"><strong>Prerequisite:</strong></td>
@@ -399,15 +399,15 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 10</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 10</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
-            <td><img src="icons/mass.png" title="Mass" /> 5</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 5</td>
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td><img src="icons/time.png" title="Time" /> error:time seconds</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/time.png" title="Time" /> error:time seconds</td>
         </tr>
         <tr>
             <td align="right"><strong>Prerequisite:</strong></td>
@@ -426,15 +426,15 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 10</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 10</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
-            <td><img src="icons/mass.png" title="Mass" /> 5</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 5</td>
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td><img src="icons/time.png" title="Time" /> error:time seconds</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/time.png" title="Time" /> error:time seconds</td>
         </tr>
         <tr>
             <td align="right"><strong>Prerequisite:</strong></td>
@@ -453,15 +453,15 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 10</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 10</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
-            <td><img src="icons/mass.png" title="Mass" /> 5</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 5</td>
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td><img src="icons/time.png" title="Time" /> error:time seconds</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/time.png" title="Time" /> error:time seconds</td>
         </tr>
         <tr>
             <td align="right"><strong>Prerequisite:</strong></td>
@@ -480,15 +480,15 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 10</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 10</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
-            <td><img src="icons/mass.png" title="Mass" /> 5</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 5</td>
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td><img src="icons/time.png" title="Time" /> error:time seconds</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/time.png" title="Time" /> error:time seconds</td>
         </tr>
         <tr>
             <td align="right"><strong>Prerequisite:</strong></td>
