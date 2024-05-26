@@ -103,7 +103,7 @@ The following orders can be issued to the unit:
 
 ### Weapons
 <details>
-<summary>Gauss Cannon</summary>
+<summary>Flamethrower</summary>
 <p>
     <table>
         <tr>
