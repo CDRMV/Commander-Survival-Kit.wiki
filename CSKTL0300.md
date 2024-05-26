@@ -110,7 +110,7 @@ The following orders can be issued to the unit:
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/guard.png" title="Assist" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/stand-ground.png" title="Fire State" /></td>
 <tr>
-<td><img float="left" src="icons/orders/unload.png" title="Transport" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/unload.png" title="Transport" /></td>
 </table>
 
 ### Transport capacity
