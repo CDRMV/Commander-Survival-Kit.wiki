@@ -103,7 +103,7 @@ The following orders can be issued to the unit:
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/guard.png" title="Assist" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/stand-ground.png" title="Fire State" /></td>
 <tr>
-<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/dive.png" title="Toogle between Underground and Surface Mode" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/dive.png" title="Toggle between Underground and Surface Mode" /></td>
 <td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/intel-counter.png" title="Personal Cloak
 Turn the selected units cloaking on/off" /></td>
 </table>
