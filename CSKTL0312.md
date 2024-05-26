@@ -71,7 +71,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Transport class:</strong></td>
-            <td><img src="icons/attached.png" title="Attached" /> Large</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/attached.png" title="Attached" /> Large</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
