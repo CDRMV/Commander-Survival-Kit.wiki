@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="icons/units/unidentified_icon.png" title="Nix unit icon" /><img align="right" src="icons/strategicicons/icon_bot3_directfire_rest.png" title="icon_bot3_directfire" />Nix<br />Tech 3 Multifunctional Assault Bot
+                <img align="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKTL0301_icon.png" title="Nix unit icon" /><img align="right" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/strategicicons/icon_bot3_directfire_rest.png" title="icon_bot3_directfire" />Nix<br />Tech 3 Multifunctional Assault Bot
             </th>
         </tr>
     </thead>
@@ -23,12 +23,12 @@
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
-            <td><img src="icons/T3.png" title="Tech 3" /> 3</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/T3.png" title="Tech 3" /> 3</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Health:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 2500</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/health.png" title="Health" /> 2500</td>
         </tr>
         <tr>
             <td align="right"><strong>Armour:</strong></td>
@@ -37,11 +37,11 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 5400</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 5400</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
-            <td><img src="icons/mass.png" title="Mass" /> 480</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 480</td>
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
@@ -98,20 +98,20 @@ It is classified as a tech 3 multifunctional assault bot unit.
 ### Abilities
 Hover over abilities to see effect descriptions.
 
-* <span title="error:description">Jetpack (Coming Soon)</span>
-* <span title="error:description">Random Weapon Variations (Coming Soon)</span>
+* <span title="error:description">Jetpack</span>
+* <span title="error:description">Random Weapon Variations</span>
 
 ### Order capabilities
 The following orders can be issued to the unit:
 <table>
-<td><img float="left" src="icons/orders/move.png" title="Move" /></td>
-<td><img float="left" src="icons/orders/attack.png" title="Attack" /></td>
-<td><img float="left" src="icons/orders/patrol.png" title="Patrol" /></td>
-<td><img float="left" src="icons/orders/stop.png" title="Stop" /></td>
-<td><img float="left" src="icons/orders/guard.png" title="Assist" /></td>
-<td><img float="left" src="icons/orders/stand-ground.png" title="Fire State" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/move.png" title="Move" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/attack.png" title="Attack" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/patrol.png" title="Patrol" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/stop.png" title="Stop" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/guard.png" title="Assist" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/stand-ground.png" title="Fire State" /></td>
 <tr>
-<td><img float="left" src="icons/orders/toggle-weapon.png" title="error:JetPack no title" /></td>
+<td><img float="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/orders/toggle-weapon.png" title="error:JetPack no title" /></td>
 </table>
 
 ### Enhancements
