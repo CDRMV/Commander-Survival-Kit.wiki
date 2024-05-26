@@ -590,15 +590,15 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 10</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 10</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
-            <td><img src="icons/mass.png" title="Mass" /> 5</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 5</td>
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td><img src="icons/time.png" title="Time" /> error:time seconds</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/time.png" title="Time" /> error:time seconds</td>
         </tr>
         <tr>
             <td align="right"><strong>Prerequisite:</strong></td>
@@ -664,41 +664,6 @@ The following orders can be issued to the unit:
 
 
 ### Weapons
-<details>
-<summary>Hells Fury Riot Gun</summary>
-<p>
-    <table>
-        <tr>
-            <td align="right"><strong>Target type:</strong></td>
-            <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Projectile:</strong></td>
-            <td><a href="Projectiles#null"><code>Null</code></a></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>0 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage:</strong></td>
-            <td>0 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage type:</strong></td>
-            <td><code>Normal</code></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Max range:</strong></td>
-            <td> <span title="0.36 km, 0.22 mi">18 (360 m)</span></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Firing cycle:</strong></td>
-            <td>Once every 0.3s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
-        </tr>
-    </table>
-</p>
-</details>
 <details>
 <summary>Dual-Barreled Hiro Plasma Cannon (×2)</summary>
 <p>
