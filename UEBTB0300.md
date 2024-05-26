@@ -49,7 +49,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Build rate:</strong></td>
-            <td><img src="icons/build.png" title="Build" /> 5</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/build.png" title="Build" /> 5</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
