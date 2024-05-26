@@ -115,7 +115,7 @@ Load into or onto another unit" /></td>
 
 ### Weapons
 <details>
-<summary>Tom Cat Machinegun</summary>
+<summary>Heavy Plasma Maser Cannon</summary>
 <p>
     <table>
         <tr>
