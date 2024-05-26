@@ -109,7 +109,7 @@ Load into or onto another unit" /></td>
 
 ### Weapons
 <details>
-<summary>Gauss Cannon</summary>
+<summary>Plasma Railgun</summary>
 <p>
     <table>
         <tr>
