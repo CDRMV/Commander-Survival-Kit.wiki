@@ -109,7 +109,7 @@ Load into or onto another unit" /></td>
 
 ### Weapons
 <details>
-<summary>Advanced Maser Cannon</summary>
+<summary>Advanced Maser Beam Cannons</summary>
 <p>
     <table>
         <tr>
