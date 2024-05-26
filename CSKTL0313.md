@@ -167,7 +167,7 @@ Load into or onto another unit" /></td>
 </p>
 </details>
 <details>
-<summary>Gauss Cannon</summary>
+<summary>Light Hellfire Missile</summary>
 <p>
     <table>
         <tr>
