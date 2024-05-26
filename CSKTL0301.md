@@ -135,7 +135,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/time.png" title="Time" /> error:time seconds</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/time.png" title="Time" /> 5</td>
         </tr>
         <tr>
             <td align="right"><strong>Prerequisite:</strong></td>
@@ -189,7 +189,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/time.png" title="Time" /> error:time seconds</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/time.png" title="Time" /> 5</td>
         </tr>
         <tr>
             <td align="right"><strong>Prerequisite:</strong></td>
@@ -243,7 +243,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/time.png" title="Time" /> error:time seconds</td>
+            <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/time.png" title="Time" /> 5</td>
         </tr>
         <tr>
             <td align="right"><strong>Prerequisite:</strong></td>
