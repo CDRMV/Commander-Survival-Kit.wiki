@@ -108,7 +108,7 @@ This unit counts as `SIZE4` for adjacency effects from other structures. This th
 
 ### Construction
 Build times from the Steam/retail version of the game:
-* <img src="icons/time.png" title="Time" /> 03:20 ‒ <img src="icons/energy.png" title="Energy" /> 80/s ‒ <img src="icons/mass.png" title="Mass" /> 8/s — Upgrade from <a href="UEBTB0200">Tech 2 Lightning Cannon</a>
+* <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/time.png" title="Time" /> 03:20 ‒ <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/energy.png" title="Energy" /> 80/s ‒ <img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/mass.png" title="Mass" /> 8/s — Upgrade from <a href="UEBTB0200">Tech 2 Lightning Cannon</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:
