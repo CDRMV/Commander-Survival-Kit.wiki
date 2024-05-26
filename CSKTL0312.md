@@ -127,6 +127,10 @@ Load into or onto another unit" /></td>
 <p>
     <table>
         <tr>
+            <td align="right"><strong>Guided:</strong></td>
+            <td>No</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Target type:</strong></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
@@ -173,6 +177,10 @@ Load into or onto another unit" /></td>
 <summary>Long Range Cruise Missile</summary>
 <p>
     <table>
+        <tr>
+            <td align="right"><strong>Guided:</strong></td>
+            <td>Yes</td>
+        </tr>
         <tr>
             <td align="right"><strong>Target type:</strong></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
