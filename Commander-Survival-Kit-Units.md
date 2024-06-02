@@ -270,6 +270,8 @@ Several of the included Units are remasters from my two scrapped Mods: FBP New T
 <td>
 <table>
 <tr>
+        <td><a href="CSKAA0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Comingt Soon" width="64px" /></a></td>
+        <td><a href="CSKAA0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/unidentified_icon.png" title="Comingt Soon" width="64px" /></a></td>
         <td><a href="CSKAL0404"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0404_icon.png" title="Experimental Quadruped Fortress" width="64px" /></a></td>
         <td><a href="CSKAL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0400_icon.png" title="Experimental Habitat Walker" width="64px" /></a></td>
         <td><a href="CSKAL0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKAL0401_icon.png" title="Experimental Assembly Walker" width="64px" /></a></td>
