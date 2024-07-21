@@ -1,10 +1,10 @@
-"Assasinit Class": Tech 2 Mobile Naval Weapon Platform
+"Cyros Class": Tech 2 Mobile Naval Weapon Platform
 ----
 <table align="right">
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCS0220_icon.png" title="Assasinit Class unit icon" /><img align="right" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/strategicicons/icon_ship2_missile_rest.png" title="icon_ship2_missile" />Cyros Class<br />Tech 2 Mobile Naval Weapon Platform
+                <img align="left" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCS0220_icon.png" title="Cyros Class unit icon" /><img align="right" src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/strategicicons/icon_ship2_missile_rest.png" title="icon_ship2_missile" />Cyros Class<br />Tech 2 Mobile Naval Weapon Platform
             </th>
         </tr>
     </thead>
