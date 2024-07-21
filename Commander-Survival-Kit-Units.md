@@ -371,6 +371,75 @@ Several of the included Units are remasters from my two scrapped Mods: FBP New T
 ---------------------------------------------------------------  
 <br>
 
+<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/seraphim_banner_icon.png" title="Seraphim" width="360px"/>
+<details>
+<summary>Show Seraphim Units</summary>
+<br>Version 1 contains the following new Seraphim units:
+<table>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/seraphim_t1_banner_icon.png" title="Tech 1" width="280px"/></td></tr>
+<tr>
+<td>
+<table>
+    <tr>
+        <td><a href="CSKSA0100"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKSA0100_icon.png" title="Tech 1 Flying Saucer" width="64px" /></a></td>
+    </tr>
+</table>
+</td>
+    </tr>
+</table>
+
+<table>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/seraphim_t2_banner_icon.png" title="Tech 2" width="280px"/></td></tr>
+<tr>
+<td>
+<table>
+    <tr>
+        <td><a href="CSKSA0200"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKSA0200_icon.png" title="Tech 2 Flying Saucer" width="64px" /></a></td>
+    </tr>
+</table>
+</td>
+    </tr>
+</table>
+
+<table>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/seraphim_t3_banner_icon.png" title="Tech 3" width="280px"/></td></tr>
+<tr>
+<td>
+<table>
+    <tr>
+        <td><a href="CSKSL0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKSL0300_icon.png" title="Tech 3 heavy Assault Walker" width="64px" /></a></td>
+        <td><a href="CSKSA0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKSA0300_icon.png" title="Tech 3 Flying Saucer"
+        <td><a href="CSKSA0301"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKSA0301_icon.png" title="Tech 3 Type 2 Attack Drone"
+ width="64px" /></a></td>
+    </tr>
+</table>
+</td>
+    </tr>
+</table>
+
+<table>
+<tr> <td><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/seraphim_t4_banner_icon.png" title="Experimental" width="280px"/></td></tr>
+<tr>
+<td>
+<table>
+    <tr>
+        <td><a href="URBCB0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0400_icon.png" title="Experimental Magnet Defense" width="64px" /></a></td>
+        <td><a href="URBCB0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0401_icon.png" title="Experimental Point Defense" width="64px" /></a></td>
+        <td><a href="CSKCL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0400_icon.png" title="Experimental Defense Walker" width="64px" /></a></td>
+        <td><a href="CSKCL0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0401_icon.png" title="Experimental Siege Walker" width="64px" /></a></td>
+        <td><a href="CSKCL0402"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0402_icon.png" title="Experimental Cyber Worm" width="64px" /></a></td>
+        <td><a href="CSKCL0403"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0403_icon.png" title="Experimental Attack Cyborg" width="64px" /></a></td>
+        <td><a href="CSKCL0405"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0405_icon.png" title="Experimental Support Cyborg" width="64px" /></a></td>
+    </tr>
+</table>
+</td>
+    </tr>
+</table>
+</details>
+
+---------------------------------------------------------------  
+<br>
+
 
 </brewwikimodunits>
 
