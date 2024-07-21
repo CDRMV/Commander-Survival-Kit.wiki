@@ -81,7 +81,7 @@
     </tbody>
 </table>
 
-"Assasinit Class" is a Cybran naval unit included in *Commander Survival Kit Units*.
+"Cyros Class" is a Cybran naval unit included in *Commander Survival Kit Units*.
 It is classified as a tech 2 mobile naval weapon platform unit.
 <p><error:buildable unit with no build description></p>
 
