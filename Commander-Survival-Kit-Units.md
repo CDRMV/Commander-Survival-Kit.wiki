@@ -408,7 +408,7 @@ Several of the included Units are remasters from my two scrapped Mods: FBP New T
 <table>
     <tr>
         <td><a href="CSKSL0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKSL0300_icon.png" title="Tech 3 heavy Assault Walker" width="64px" /></a></td>
-        <td><a href="CSKSA0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKSA0300_icon.png" title="Tech 3 Flying Saucer"
+        <td><a href="CSKSA0300"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKSA0300_icon.png" title="Tech 3 Flying Saucer"/></a></td>
         <td><a href="CSKSA0301"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKSA0301_icon.png" title="Tech 3 Type 2 Attack Drone"
  width="64px" /></a></td>
     </tr>
