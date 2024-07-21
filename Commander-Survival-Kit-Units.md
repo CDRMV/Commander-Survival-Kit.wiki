@@ -423,13 +423,7 @@ Several of the included Units are remasters from my two scrapped Mods: FBP New T
 <td>
 <table>
     <tr>
-        <td><a href="URBCB0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0400_icon.png" title="Experimental Magnet Defense" width="64px" /></a></td>
-        <td><a href="URBCB0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/URBCB0401_icon.png" title="Experimental Point Defense" width="64px" /></a></td>
-        <td><a href="CSKCL0400"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0400_icon.png" title="Experimental Defense Walker" width="64px" /></a></td>
-        <td><a href="CSKCL0401"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0401_icon.png" title="Experimental Siege Walker" width="64px" /></a></td>
-        <td><a href="CSKCL0402"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0402_icon.png" title="Experimental Cyber Worm" width="64px" /></a></td>
-        <td><a href="CSKCL0403"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0403_icon.png" title="Experimental Attack Cyborg" width="64px" /></a></td>
-        <td><a href="CSKCL0405"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/units/CSKCL0405_icon.png" title="Experimental Support Cyborg" width="64px" /></a></td>
+        <td></td>
     </tr>
 </table>
 </td>
