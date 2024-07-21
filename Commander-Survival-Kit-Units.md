@@ -286,7 +286,7 @@ Several of the included Units are remasters from my two scrapped Mods: FBP New T
 ---------------------------------------------------------------  
 <br>
 
-<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_banner.png" title="Cybran Nation" width="360px"/>
+<img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/icons/cybran_banner_icon.png" title="Cybran Nation" width="360px"/>
 <details>
 <summary>Show Cybran Units</summary>
 <br>Version 1 contains the following new Cybran units:
