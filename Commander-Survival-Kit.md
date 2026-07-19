@@ -19,11 +19,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Version:</strong></td>
-            <td>17</td>
+            <td>27</td>
         </tr>
         <tr>
             <td align="right"><strong>Development Version:</strong></td>
-            <td>18</td>
+            <td>28</td>
         </tr>
     </tbody>
 </table>
