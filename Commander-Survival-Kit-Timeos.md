@@ -40,6 +40,12 @@
 Coming soon
 </blockquote>
 
+## Content
+
+<blockquote>
+Coming soon
+</blockquote>
+
 
 <brewwikitoc>
 
