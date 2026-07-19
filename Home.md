@@ -22,9 +22,9 @@ Commander Survival Kit: Research (short C.S.K.: Research) is an upcoming Sim Mod
 <th align="center"><a href="Commander Survival Kit"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/images/mods/commander-survival-kit.png" title="Commander Survival Kit" /></a></th>
 <th align="center"><a href="Commander Survival Kit Units"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/images/mods/commander-survival-kit-units.png" width="160px" title="Commander Survival Kit Units" /></a></th>
 <th align="center"><a href="Commander Survival Kit Research"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/images/mods/commander-survival-kit-research.png" width="160px" title="Commander Survival Kit Research" /></a></th>
-<th align="center"><a href="Commander Survival Kit Research"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/images/mods/commander-survival-kit-timeos.png" width="160px" title="Commander Survival Kit Timeos" /></a></th>
-<th align="center"><a href="Commander Survival Kit Research"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/images/mods/commander-survival-kit-ammunition.png" width="160px" title="Commander Survival Kit Ammunition" /></a></th>
-<th align="center"><a href="Commander Survival Kit Research"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/images/mods/commander-survival-kit-tutorials.png" width="160px" title="Commander Survival Kit Tutorials" /></a></th>
+<th align="center"><a href="Commander Survival Kit Timeos"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/images/mods/commander-survival-kit-timeos.png" width="160px" title="Commander Survival Kit Timeos" /></a></th>
+<th align="center"><a href="Commander Survival Kit Ammunition"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/images/mods/commander-survival-kit-ammunition.png" width="160px" title="Commander Survival Kit Ammunition" /></a></th>
+<th align="center"><a href="Commander Survival Kit Tutorials"><img src="/CDRMV/Commander-Survival-Kit/blob/main/documentation/wiki/images/mods/commander-survival-kit-tutorials.png" width="160px" title="Commander Survival Kit Tutorials" /></a></th>
 </tr>
 <tr>
 <th align="center"><a href="Commander Survival Kit">Commander Survival Kit</a></th>
