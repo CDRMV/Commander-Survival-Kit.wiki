@@ -19,11 +19,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Status:</strong></td>
-            <td>In Development</td>
+            <td>Released</td>
         </tr>
         <tr>
             <td align="right"><strong>Version:</strong></td>
-            <td>1</td>
+            <td>2</td>
         </tr>
     </tbody>
 </table>
@@ -31,8 +31,8 @@
 </brewwikimodinfobox>
 <brewwikileadtext>
 
-***Commander Survival Kit Research*** is a mod by CDRMV. Its mod menu description is:
-<blockquote>A Addon for the Commander Survival Kit, which adds a Research System into the Game.</blockquote>
+***Commander Survival Kit Timeos*** is a mod by CDRMV. Its mod menu description is:
+<blockquote>A Sim Mod, which locks and unlocks each tech Levels in specific wait times set by the player.</blockquote>
 
 <brewwikitoc>
 
