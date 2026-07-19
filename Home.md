@@ -26,6 +26,8 @@ Commander Survival Kit: Research (short C.S.K.: Research) is an upcoming Sim Mod
 <th align="center"><a href="Commander Survival Kit">Commander Survival Kit</a></th>
 <th align="center"><a href="Commander Survival Kit Units">Commander Survival Kit Units</a></th>
 <th align="center"><a href="Commander Survival Kit Research">Commander Survival Kit Research</a></th></tr>
+<th align="center"><a href="Commander Survival Kit Timeos">Commander Survival Kit Timeos</a></th></tr>
+<th align="center"><a href="Commander Survival Kit Ammunition">Commander Survival Kit Ammunition</a></th></tr>
 </table>
 <dl>
 <dt><img align="left" height="27px" src="https://raw.githubusercontent.com/The-Balthazar/BrewWikiGen/master/BrewWikiGen.png" /></dt>
